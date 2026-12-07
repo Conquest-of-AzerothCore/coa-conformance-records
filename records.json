@@ -1,0 +1,18 @@
+{
+  "cultist/all": "records/cultist-all",
+  "felsworn/all": "records/felsworn-all",
+  "guardian/all": "records/guardian-all",
+  "knight_of_xoroth/all": "records/knight_of_xoroth-all",
+  "necromancer/all": "records/necromancer-all",
+  "primalist/all": "records/primalist-all",
+  "ranger/all": "records/ranger-all",
+  "reaper/all": "records/reaper-all",
+  "starcaller/all": "records/starcaller-all",
+  "sun_cleric/all": "records/sun_cleric-all",
+  "templar/all": "records/templar-all",
+  "templar/stack": "records/templar-stack",
+  "tinker/all": "records/tinker-all",
+  "venomancer/all": "records/venomancer-all",
+  "witch_doctor/all": "records/witch_doctor-all",
+  "witch_hunter/all": "records/witch_hunter-all"
+}
