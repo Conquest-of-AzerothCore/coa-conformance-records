@@ -38,19 +38,16 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun \
 
 - **Short regression screen (`--short`)**:
 
-`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. While `runemaster/all` (class `32`) is still pending (16 of 17 generations currently present), pass explicit `--class` flags for the 15 covered finished classes:
+`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 17 finished generations are present, so `--short` runs without `--class` filters:
 
 ```sh
 python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
-  --records /path/to/coa-conformance-records/records.json \
-  --class 13 --class 14 --class 15 --class 17 --class 18 --class 19 \
-  --class 21 --class 23 --class 25 --class 26 --class 27 --class 28 \
-  --class 29 --class 30 --class 31
+  --records /path/to/coa-conformance-records/records.json
 ```
 
-Once `runemaster/all` is committed, `--class` filters can be omitted for `--short`.
+`--class <CLASS_ID>` still narrows a short rerun to selected finished classes.
 
-## Coverage and provenance (16 / 17 finished generations)
+## Coverage and provenance (17 / 17 finished generations)
 
 All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`.
 
@@ -72,7 +69,7 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 | 29 | `venomancer/all` | `records/venomancer-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,421 | 4,140 | Present |
 | 30 | `reaper/all` | `records/reaper-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,207 | 1,757 | Present |
 | 31 | `primalist/all` | `records/primalist-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,777 | 2,760 | Present |
-| 32 | `runemaster/all` | — | — | — | — | — | — | — | — | **Pending** (PR `#15180` merged 2026-12-07 as `8245ebb847`; archive on separate workstation / USB `coa-resources` drive) |
+| 32 | `runemaster/all` | `records/runemaster-all` | Runemaster class-end pair P-1, run 1 (`20261206-211212`) | 2026-12-06 | `a0e37b8d6a20` | `91a12e9f5d88` | `1f7def36e288` | 2,575 | 3,104 | Present (P-1, see caveats) |
 
 ### Full provenance hashes
 
@@ -86,10 +83,16 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
   - Layered prove verdict substitutions on the same build (`500249`, `803074`, `704449`, plus L-END7)
   - Worldserver SHA-256: `d5a8e40bd7d135a3cc4366100e6eeec346fcd6ad84199c03460fa2d219f5e1f4`
   - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
+- **`runemaster/all`** (class-end pair P-1, run 1: `verify_all.py` gameplay stamp `20261206-211212`, started `2026-12-06T20:12:12+00:00`, 3,104 scenarios, 0 failed; compare output `compare-run1`, 2,575 verdicts over 2,254 labels):
+  - Server commit: `a0e37b8d6a2057f3b9ed21b74925b11496835634` (`feat/runemaster-conformance`, merge of `origin/main` `91a12e9f5d` into the branch; the branch merged to `main` via PR `#15180` as `8245ebb847`)
+  - Base `origin/main`: `91a12e9f5d8829c7f6b446c0013bae2d9d43566f`
+  - Worldserver SHA-256: `1f7def36e288f59cee88425b512e7599e8b71fa0af88ab728219961727923bf9`
+  - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
+  - Source archive: `runemaster-p1-verdict-set.tar.zst` (SHA-256 `1c4f16d96acbf5cf521c983c1916f4c4beba0ab841ce47f1be056525799bd34d`), `runemaster-record/p1/compare-run1/`; byte-identical to `results/253-final_compare-run1/` of `runemaster-final-verdict-set.tar.zst` and to the author's records map entry for `#15180`.
 
 ## Known caveats
 
-- **Missing generation (`runemaster/all`)**: Class 32 (PR `#15180`, merged `2026-12-07` as `8245ebb847`) is not yet in `records.json`. Its verdict archive (`runemaster-final-verdict-set.tar.zst`) lives on another workstation / the `coa-resources` USB drive. Until it is added, a full long rerun prints `runemaster/all: no_record` and `--short` requires excluding `--class 32`.
+- **`runemaster/all` is the P-1 record**: `records/runemaster-all/` holds the class-end pair P-1 run 1 compare output (build `1f7def36e288`, commit `a0e37b8d6a20`), as named in PR `#15180`. P-1 predates the D-1 data-claim lots (and passes 2, 2b and 3), fixes F-22 to F-26 (Runemaster ADR 0005), the later `origin/main` merge of `8c9f01a522` (monster resistance), and the round 13 review fixes (Runemaster ADR 0006). Those later verdicts ran as counted pairs on their own lot or lane builds and are not in this record; no long rerun of class 32 on the final build (`4fbd3a994c32`) exists. Diffs against `origin/main` after `#15180` can therefore list the intended changes from those later fixes, and labels added after P-1 have no verdict here (the `#15180` short-rerun screen reported 7 such proc-rate families as `one_side`). Refresh this record with a long rerun of class 32 when one is available.
 - **`witch_hunter/all` pre-`#15173`**: Captured on `2026-12-06` before PR `#15173` (`a7dea17f4f`, merged `2026-12-07`, Shadowstorm heal cap rework and Noctis 80% restore). Diffs against `origin/main` after `#15173` will list those intended Witch Hunter changes until this record is refreshed.
 - **Single-run baseline (`tinker-class-end-2`)**: The 15 generations from `tinker-class-end-2` passed all 41,282 scenarios (0 failed, 0 missing) and were reviewed with zero server regressions against prior records, with the following known findings recorded in that run:
   - `primalist/all` `704099` (`extra_strike_ratio`, `dual_wield_both_weapons_ratio`): `alert` caused by a test-expectation edit on `main` from `#14940` (`0.4` -> `0.375`).
@@ -98,14 +101,13 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 - **`records/tinker-all/` scope**: Holds only the layered `verdicts.json` from `layered/170917` (pair run 1 compare with focused prove layers substituted). Entries added after the pair (such as `803074 mine_targets` after ADR 1610) have no verdict in `layered/170917` and are absent here. Companion markdown/TSV outputs from `tinker-all/` are intentionally omitted because they predate the layered prove substitutions.
 - **Byte-identical `verdicts.json` headers**: All `verdicts.json` files are copied verbatim from their original compare outputs. Their header `manifest` and `results` fields still record the original workstation paths as metadata; `conformance.py rerun` and `diff.py` only read the JSON verdict entries and do not open those paths.
 
-## Adding or updating a generation (including `runemaster/all`)
+## Adding or updating a generation
 
 1. Obtain the long-run compare directory (`verdicts.json` and, when matching that exact verdict set, `report.md`, `alerts.tsv`, `questions.md`, `levers.md`). Never include `.short-rerun`, `screen.md`, `impact.md`, or anything from `confirm/compare/`.
-   - For `runemaster/all`, unpack the P-1 or final compare directory from `runemaster-final-verdict-set.tar.zst` (archived under `conformance-archives/runemaster/` on `coa-resources`) into `records/runemaster-all/`.
 2. Add or update the entry in `records.json`, keeping keys sorted:
 
 ```json
-"runemaster/all": "records/runemaster-all"
+"<class_name>/<generation>": "records/<class_name>-<generation>"
 ```
 
 3. Validate `records.json` with CoA's own `rerun.check_records` (from an `azerothcore-wotlk-coa` checkout):

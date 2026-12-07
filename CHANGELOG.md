@@ -6,8 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-- Pending: add `runemaster/all` (class 32, PR `#15180`, merged `2026-12-07`) once retrieved from `coa-resources`.
-- Pending: refresh `witch_hunter/all` (class 15) post-`#15173`.
+### Added
+
+- `runemaster/all` (class 32, PR `#15180`, merged `2026-12-07` as `8245ebb847`): `records/runemaster-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair P-1 run 1 compare output (`20261206-211212`, `a0e37b8d6a20` on base `91a12e9f5d88`, build `1f7def36e288`, 2,575 verdicts, 3,104 scenarios) in `runemaster-p1-verdict-set.tar.zst`. `records.json` now covers all 17 finished generations, so `rerun --short` no longer needs `--class` filters.
+
+### Changed
+
+- `README.md`: coverage table at 17 / 17, `runemaster/all` provenance hashes, `--short` usage without `--class` filters, and a caveat that the Runemaster record predates the D-1 data-claim lots, fixes F-22 to F-26 and the round 13 review fixes.
+
+### Pending
+
+- Refresh `witch_hunter/all` (class 15) post-`#15173`.
+- Refresh `runemaster/all` with a long rerun of class 32 on a post-`#15180` build.
 
 ## [2026-12-07]
 
