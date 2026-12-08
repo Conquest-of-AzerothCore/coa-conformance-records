@@ -38,7 +38,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun \
 
 - **Short regression screen (`--short`)**:
 
-`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 18 finished generations are present, so `--short` runs without `--class` filters:
+`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 19 finished generations are present, so `--short` runs without `--class` filters:
 
 ```sh
 python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
@@ -47,7 +47,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
 
 `--class <CLASS_ID>` still narrows a short rerun to selected finished classes.
 
-## Coverage and provenance (18 / 18 finished generations)
+## Coverage and provenance (19 / 19 finished generations)
 
 All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`.
 
@@ -63,6 +63,7 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 | 19 | `templar/stack` | `records/templar-stack` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 53 | 40 | Present |
 | 21 | `ranger/all` | `records/ranger-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,681 | 2,240 | Present |
 | 23 | `necromancer/all` | `records/necromancer-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,646 | 3,735 | Present |
+| 24 | `pyromancer/all` | `records/pyromancer-all` | Pyromancer final full run (`20261208-090625`) | 2026-12-08 | `78f945bb978c` | `136f2dc7a27e` | `22f70e9b177f` | 3,204 | 2,351 | Present (see caveats) |
 | 25 | `cultist/all` | `records/cultist-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,201 | 1,923 | Present |
 | 26 | `starcaller/all` | `records/starcaller-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,771 | 2,065 | Present |
 | 27 | `sun_cleric/all` | `records/sun_cleric-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,884 | 3,988 | Present |
@@ -98,8 +99,16 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
   - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
   - Source archive: the workstation re-audit set `barbarian-20261208-37409a60d8/barbarian-all/` (`SHA256SUMS`, `MANIFEST.md`).
 
+- **`pyromancer/all`** (final full run of the class: `verify_all.py` gameplay stamp `20261208-090625`, 2,351 scenarios, 2,351 passed, 0 failed; compare output `compare/`, 3,204 verdicts over 2,863 labels):
+  - Generation commit: `7feb33a2f69921e4dfe9912062ba8b81a064c38d` (`feat/pyromancer-conformance`), server commit `78f945bb978c2d78664718dc72a6bbed05dc24c9` (no `src` change between the two)
+  - Base `origin/main`: `136f2dc7a27e04696988997018df2f619e22241f`
+  - Worldserver SHA-256: `22f70e9b177f7ad2f67f5879cad1a0fba83584d933629685d6ef3e8ed1227315`
+  - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
+  - Source archive: the workstation re-audit set `pyromancer-20261208-7feb33a2f6/pyromancer-all/` (`SHA256SUMS`, `MANIFEST.md`).
+
 ## Known caveats
 
+- **`pyromancer/all` is one full run on the final head** (owner choice, 2026-12-08): 404 claims, 404 behaviour. It holds 30 `alert` verdicts that no claim cites, and the run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with every scenario passed. Recorded before the class branch is pushed; until that branch and the Barbarian PR `#15261` merge, `rerun.check_records` on `main` refuses this map because it names `pyromancer/all` and `barbarian/all`, which `main` does not list as finished. Validated on 2026-12-08 in two halves of 18 entries each: the Pyromancer branch without `barbarian/all`, the Barbarian branch without `pyromancer/all`.
 - **`barbarian/all` is the pair run 1 record** (owner choice, 2026-12-08): `records/barbarian-all/` holds the class-end pair run 1 compare output (build `21b6612b5773`, generation commit `37409a60d8`). It predates the lot Z re-timings, fix F-bb-23 (Mak'Gora challenges by current health states, Barbarian ADR 0026), the lot Y split of Brutal Spirit into six declared claims and the resize of `707760 brutal_swing_crit` and `712468 bloodshed_low` (Barbarian ADR 0027). Those ran as focused proves layered on the pair (count of record 384/384) and are not in this record, so diffs after `#15261` can list the Mak'Gora family and the resized labels as intended changes. The run's one failed scenario is a `573228` Decapitate timing entry. Recorded while PR `#15261` is open, at the owner's request.
 - **`runemaster/all` is the P-1 record**: `records/runemaster-all/` holds the class-end pair P-1 run 1 compare output (build `1f7def36e288`, commit `a0e37b8d6a20`), as named in PR `#15180`. P-1 predates the D-1 data-claim lots (and passes 2, 2b and 3), fixes F-22 to F-26 (Runemaster ADR 0005), the later `origin/main` merge of `8c9f01a522` (monster resistance), and the round 13 review fixes (Runemaster ADR 0006). Those later verdicts ran as counted pairs on their own lot or lane builds and are not in this record; no long rerun of class 32 on the final build (`4fbd3a994c32`) exists. Diffs against `origin/main` after `#15180` can therefore list the intended changes from those later fixes, and labels added after P-1 have no verdict here (the `#15180` short-rerun screen reported 7 such proc-rate families as `one_side`). Refresh this record with a long rerun of class 32 when one is available.
 - **`witch_hunter/all` pre-`#15173`**: Captured on `2026-12-06` before PR `#15173` (`a7dea17f4f`, merged `2026-12-07`, Shadowstorm heal cap rework and Noctis 80% restore). Diffs against `origin/main` after `#15173` will list those intended Witch Hunter changes until this record is refreshed.
