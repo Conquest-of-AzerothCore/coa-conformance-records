@@ -38,7 +38,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun \
 
 - **Short regression screen (`--short`)**:
 
-`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 18 finished generations are present, so `--short` runs without `--class` filters:
+`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. With the Stormbringer branch (`feat/stormbringer-conformance`, unmerged), the CoA tool knows 20 finished generations and this map holds 19: `pyromancer/all` (class 24) has no record yet, so a `--short` rerun of every finished class refuses to start until it is added; select the recorded classes with `--class` meanwhile:
 
 ```sh
 python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
@@ -47,7 +47,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
 
 `--class <CLASS_ID>` still narrows a short rerun to selected finished classes.
 
-## Coverage and provenance (18 / 18 finished generations)
+## Coverage and provenance (19 / 20 finished generations, `pyromancer/all` absent)
 
 All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`.
 
@@ -57,6 +57,7 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 | 13 | `witch_doctor/all` | `records/witch_doctor-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,956 | 2,323 | Present |
 | 14 | `felsworn/all` | `records/felsworn-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,677 | 4,862 | Present |
 | 15 | `witch_hunter/all` | `records/witch_hunter-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,022 | 4,905 | Present (pre-`#15173`) |
+| 16 | `stormbringer/all` | `records/stormbringer-all` | Stormbringer class-end pair P-1, run 1 (`20261208-134500`) | 2026-12-08 | `3d1053246321` | `cc0757507993` | `0e302eb9361b` | 2,739 | 3,100 | Present (P-1, unmerged branch, see caveats) |
 | 17 | `knight_of_xoroth/all` | `records/knight_of_xoroth-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,332 | 2,545 | Present |
 | 18 | `guardian/all` | `records/guardian-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,364 | 1,666 | Present |
 | 19 | `templar/all` | `records/templar-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,752 | 2,333 | Present |
@@ -98,8 +99,16 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
   - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
   - Source archive: the workstation re-audit set `barbarian-20261208-37409a60d8/barbarian-all/` (`SHA256SUMS`, `MANIFEST.md`).
 
+- **`stormbringer/all`** (class-end pair P-1, run 1: `verify_all.py` gameplay stamp `20261208-134500`, 3,100 scenarios, 0 failed; compare output `compare-run1`, 2,739 verdicts over 2,391 labels):
+  - Server commit: `3d1053246321bbe790411bee43639299304ebc0e` (`feat/stormbringer-conformance`, after the merge of `origin/main` `cc07575079`; not pushed, no PR yet)
+  - Base `origin/main`: `cc075750799c308bb5a85165558f925cc1248140`
+  - Worldserver SHA-256: `0e302eb9361b18479c10487681c62bf4ca6a76e369d639d4be1f679a72ea18ce`
+  - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
+  - Source archive: `stormbringer-final-verdict-set.tar.zst` (SHA-256 `8642579dbef54b45621d9bfc145e65d494a705f509abd44ee59832eb80ae169b`), `stormbringer-record/p1/compare-run1/`.
+
 ## Known caveats
 
+- **`stormbringer/all` is the P-1 run 1 record** (owner rule O-e: one full Stormbringer run is kept here): `records/stormbringer-all/` holds the class-end pair P-1 run 1 compare output (build `0e302eb9361b`, commit `3d1053246321`). The count of record (418/418 behaviour) merges P-1 with the focused reruns R-1 (five runs of 662 scenarios) and F-1 step 0 (five runs of 390 scenarios) on the same build; those reruns added seven `*_sp` entries (`501395`, `501428`, `567520`, `582304`, `807259`, `532751` zap, `570141` `damage_sp`), resized `800699 ascendance_surge`, `807884 wrath_hit`, `300610 rooted_dmg` and `unrooted_ctl`, `707220 volt_bonus`, `806414 brine_hit`, `807716 sp_slope_*`, `705663 above_20_no_bonus` and `low_health_crit_30`, `707796 burst_crit_50`, `705666 burst_crit_25`, and changed the Blind fixture of `705675 disorient_held` and `disorient_ends`. Those verdicts are not in this record: the seven `*_sp` labels have no verdict here, and the resized labels were recorded at their P-1 sizes. In this run, `300610 rooted_dmg` is `insufficient_trials`. Recorded before the branch is pushed; the PR waits on the owner's review and go.
 - **`barbarian/all` is the pair run 1 record** (owner choice, 2026-12-08): `records/barbarian-all/` holds the class-end pair run 1 compare output (build `21b6612b5773`, generation commit `37409a60d8`). It predates the lot Z re-timings, fix F-bb-23 (Mak'Gora challenges by current health states, Barbarian ADR 0026), the lot Y split of Brutal Spirit into six declared claims and the resize of `707760 brutal_swing_crit` and `712468 bloodshed_low` (Barbarian ADR 0027). Those ran as focused proves layered on the pair (count of record 384/384) and are not in this record, so diffs after `#15261` can list the Mak'Gora family and the resized labels as intended changes. The run's one failed scenario is a `573228` Decapitate timing entry. Recorded while PR `#15261` was open, at the owner's request; it merged on `2026-12-08` as `32d7c77673`.
 - **`runemaster/all` is the P-1 record**: `records/runemaster-all/` holds the class-end pair P-1 run 1 compare output (build `1f7def36e288`, commit `a0e37b8d6a20`), as named in PR `#15180`. P-1 predates the D-1 data-claim lots (and passes 2, 2b and 3), fixes F-22 to F-26 (Runemaster ADR 0005), the later `origin/main` merge of `8c9f01a522` (monster resistance), and the round 13 review fixes (Runemaster ADR 0006). Those later verdicts ran as counted pairs on their own lot or lane builds and are not in this record; no long rerun of class 32 on the final build (`4fbd3a994c32`) exists. Diffs against `origin/main` after `#15180` can therefore list the intended changes from those later fixes, and labels added after P-1 have no verdict here (the `#15180` short-rerun screen reported 7 such proc-rate families as `one_side`). Refresh this record with a long rerun of class 32 when one is available.
 - **`witch_hunter/all` pre-`#15173`**: Captured on `2026-12-06` before PR `#15173` (`a7dea17f4f`, merged `2026-12-07`, Shadowstorm heal cap rework and Noctis 80% restore). Diffs against `origin/main` after `#15173` will list those intended Witch Hunter changes until this record is refreshed.

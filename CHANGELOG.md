@@ -8,17 +8,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `stormbringer/all` (class 16, branch `feat/stormbringer-conformance`, not yet pushed): `records/stormbringer-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair P-1 run 1 compare output (`20261208-134500`, `3d1053246321` on base `cc0757507993`, build `0e302eb9361b`, 2,739 verdicts, 3,100 scenarios) in `stormbringer-final-verdict-set.tar.zst`. `records.json` covers 19 of the 20 finished generations the Stormbringer branch knows (`pyromancer/all` absent).
 - `barbarian/all` (class 12, PR `#15261`, merged `2026-12-08` as `32d7c77673`): `records/barbarian-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair run 1 compare output (`20261208-021309`, `37409a60d8` on base `8c9f01a522`, build `21b6612b5773`, 2,577 verdicts, 2,846 scenarios). `records.json` now covers all 18 finished generations.
 - `runemaster/all` (class 32, PR `#15180`, merged `2026-12-07` as `8245ebb847`): `records/runemaster-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair P-1 run 1 compare output (`20261206-211212`, `a0e37b8d6a20` on base `91a12e9f5d88`, build `1f7def36e288`, 2,575 verdicts, 3,104 scenarios) in `runemaster-p1-verdict-set.tar.zst`. `records.json` now covers all 17 finished generations, so `rerun --short` no longer needs `--class` filters.
 
 ### Changed
 
+- `README.md`: coverage table at 19 / 20 with `stormbringer/all`, its provenance hashes and its P-1 caveat; the `--short` usage note says `pyromancer/all` has no record yet.
 - `barbarian/all`: PR `#15261` is merged (`32d7c77673`, `2026-12-08`); README and CHANGELOG no longer call it open.
 - `README.md`: coverage table at 18 / 18, `barbarian/all` provenance hashes and its pair-run caveat.
 - `README.md`: coverage table at 17 / 17, `runemaster/all` provenance hashes, `--short` usage without `--class` filters, and a caveat that the Runemaster record predates the D-1 data-claim lots, fixes F-22 to F-26 and the round 13 review fixes.
 
 ### Pending
 
+- Add `pyromancer/all` (class 24, finished on `origin/main`).
 - Refresh `witch_hunter/all` (class 15) post-`#15173`.
 - Refresh `runemaster/all` with a long rerun of class 32 on a post-`#15180` build.
 
