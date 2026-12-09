@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `bloodmage/all` (class 20, conformance merged via `#13970`; listed as finished by PR `#15339`, open): `records/bloodmage-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from a single long run's compare output (`20261209-135551`, base `e9559f6db0`, build `86f859fcaada`, 3,434 verdicts, 2,022 scenarios) on the 2026-12-09 server DBC set. `records.json` now covers 21 generations.
 - `pyromancer/all` (class 24, PR `#15263`, merged `2026-12-08` as `36eb9b46b5`): `records/pyromancer-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the final full run's compare output (`20261208-090625`, `7feb33a2f6` on base `136f2dc7a2`, build `22f70e9b177f`, 3,204 verdicts, 2,351 scenarios). `records.json` now covers 20 generations.
 - `stormbringer/all` (class 16, PR `#15293`, open): `records/stormbringer-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair P-1 run 1 compare output (`20261208-134500`, `3d1053246321` on base `cc0757507993`, build `0e302eb9361b`, 2,739 verdicts, 3,100 scenarios) in `stormbringer-final-verdict-set.tar.zst`. `records.json` covers 19 of the 20 finished generations the Stormbringer branch knows (`pyromancer/all` added afterwards).
 - `barbarian/all` (class 12, PR `#15261`, merged `2026-12-08` as `32d7c77673`): `records/barbarian-all/` (`verdicts.json`, `report.md`, `alerts.tsv`, `questions.md`) copied byte-for-byte from the class-end pair run 1 compare output (`20261208-021309`, `37409a60d8` on base `8c9f01a522`, build `21b6612b5773`, 2,577 verdicts, 2,846 scenarios). `records.json` now covers all 18 finished generations.
@@ -15,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- `README.md`: coverage table at 21 / 21 with `bloodmage/all`, its provenance hashes, its DBC set and its caveat.
 - `README.md`: coverage table at 20 / 20, `pyromancer/all` provenance hashes and caveat.
 - `README.md`: coverage table at 19 / 20 with `stormbringer/all`, its provenance hashes and its P-1 caveat.
 - `barbarian/all`: PR `#15261` is merged (`32d7c77673`, `2026-12-08`); README and CHANGELOG no longer call it open.

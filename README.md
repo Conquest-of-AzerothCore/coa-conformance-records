@@ -38,7 +38,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun \
 
 - **Short regression screen (`--short`)**:
 
-`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 20 recorded generations are present. `stormbringer/all` belongs to the unmerged PR `#15293`: until it merges, a checkout of `main` refuses this map with `records name no finished generation: stormbringer/all`, so remove that key from a copy of `records.json` or use the records commit from before it was added:
+`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 21 recorded generations are present. `bloodmage/all` needs the CoA PR `#15339`, which adds Bloodmage (class 20) to `FINISHED_CLASSES`: until it merges, a checkout of `main` refuses this map with `records name no finished generation: bloodmage/all`, so remove that key from a copy of `records.json` or use the records commit from before it was added:
 
 ```sh
 python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
@@ -47,9 +47,9 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
 
 `--class <CLASS_ID>` still narrows a short rerun to selected finished classes.
 
-## Coverage and provenance (20 / 20 generations, `stormbringer/all` on an unmerged PR)
+## Coverage and provenance (21 / 21 generations, `bloodmage/all` waiting on PR `#15339`)
 
-All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`.
+All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`, except `bloodmage/all`, measured against the 2026-12-09 set (`e264f6855ee33141ba471904545924720df2636d2fe84830428509b151d7ba39`, which differs from the previous set in strings only).
 
 | Class ID | Generation | Directory | Source run | Date (UTC) | Server commit | Base `origin/main` | Worldserver build | Verdicts | Scenarios | Status |
 |---:|---|---|---|---|---|---|---|---:|---:|---|
@@ -62,6 +62,7 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 | 18 | `guardian/all` | `records/guardian-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,364 | 1,666 | Present |
 | 19 | `templar/all` | `records/templar-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,752 | 2,333 | Present |
 | 19 | `templar/stack` | `records/templar-stack` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 53 | 40 | Present |
+| 20 | `bloodmage/all` | `records/bloodmage-all` | Bloodmage long run (`20261209-135551`) | 2026-12-09 | `1d9b7d622361+` | `e9559f6db006` | `86f859fcaada` | 3,434 | 2,022 | Present (single run, see caveats) |
 | 21 | `ranger/all` | `records/ranger-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,681 | 2,240 | Present |
 | 23 | `necromancer/all` | `records/necromancer-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,646 | 3,735 | Present |
 | 24 | `pyromancer/all` | `records/pyromancer-all` | Pyromancer final full run (`20261208-090625`) | 2026-12-08 | `78f945bb978c` | `136f2dc7a27e` | `22f70e9b177f` | 3,204 | 2,351 | Present (see caveats) |
@@ -114,8 +115,15 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
   - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
   - Source archive: `stormbringer-final-verdict-set.tar.zst` (SHA-256 `8642579dbef54b45621d9bfc145e65d494a705f509abd44ee59832eb80ae169b`), `stormbringer-record/p1/compare-run1/`.
 
+- **`bloodmage/all`** (single long run of class 20: `verify_all.py` gameplay stamp `20261209-135551`, 2,022 scenarios, 2,022 passed, 0 failed; compare output `compare/`, 3,434 verdicts):
+  - Server commit: `1d9b7d622361` (`chore/conformance-snapshots-dbc-20261209`, PR `#15339`) with `snapshots.py` listing Bloodmage, no `src` change from base
+  - Base `origin/main`: `e9559f6db0067d457b6e7190179ccb1de3fd9b17`
+  - Worldserver SHA-256: `86f859fcaadaabe6f3ddb0fad731144a15f6a3d4919188b70bb953834a2167d5`
+  - `Spell.dbc` SHA-256: `e264f6855ee33141ba471904545924720df2636d2fe84830428509b151d7ba39`
+
 ## Known caveats
 
+- **`bloodmage/all` is a single long run recorded after the class merged** (owner request, 2026-12-09): Bloodmage's conformance merged via `#13970`, but the class was never listed in `FINISHED_CLASSES` and had no record. This run regenerates the class from `origin/main` `e9559f6db0` on the 2026-12-09 DBC set: 2,222 `ok`, 68 `alert`, 17 `insufficient_trials`. The run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with every scenario passed. The commit carries a `+` because `snapshots.py` already listed Bloodmage when the worldserver was built; no server source differed from the base.
 - **`pyromancer/all` is one full run on the final head** (owner choice, 2026-12-08): 404 claims, 404 behaviour. It holds 30 `alert` verdicts that no claim cites, and the run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with every scenario passed. Recorded before the class branch was pushed; PR `#15263` merged on `2026-12-08` as `36eb9b46b5`.
 - **`stormbringer/all` is the P-1 run 1 record** (owner rule O-e: one full Stormbringer run is kept here): `records/stormbringer-all/` holds the class-end pair P-1 run 1 compare output (build `0e302eb9361b`, commit `3d1053246321`). The count of record (418/418 behaviour) merges P-1 with the focused reruns R-1 (five runs of 662 scenarios) and F-1 step 0 (five runs of 390 scenarios) on the same build; those reruns added seven `*_sp` entries (`501395`, `501428`, `567520`, `582304`, `807259`, `532751` zap, `570141` `damage_sp`), resized `800699 ascendance_surge`, `807884 wrath_hit`, `300610 rooted_dmg` and `unrooted_ctl`, `707220 volt_bonus`, `806414 brine_hit`, `807716 sp_slope_*`, `705663 above_20_no_bonus` and `low_health_crit_30`, `707796 burst_crit_50`, `705666 burst_crit_25`, and changed the Blind fixture of `705675 disorient_held` and `disorient_ends`. Those verdicts are not in this record: the seven `*_sp` labels have no verdict here, and the resized labels were recorded at their P-1 sizes. In this run, `300610 rooted_dmg` is `insufficient_trials`. Recorded before the branch was pushed; PR `#15293` is open.
 - **`barbarian/all` is the pair run 1 record** (owner choice, 2026-12-08): `records/barbarian-all/` holds the class-end pair run 1 compare output (build `21b6612b5773`, generation commit `37409a60d8`). It predates the lot Z re-timings, fix F-bb-23 (Mak'Gora challenges by current health states, Barbarian ADR 0026), the lot Y split of Brutal Spirit into six declared claims and the resize of `707760 brutal_swing_crit` and `712468 bloodshed_low` (Barbarian ADR 0027). Those ran as focused proves layered on the pair (count of record 384/384) and are not in this record, so diffs after `#15261` can list the Mak'Gora family and the resized labels as intended changes. The run's one failed scenario is a `573228` Decapitate timing entry. Recorded while PR `#15261` was open, at the owner's request; it merged on `2026-12-08` as `32d7c77673`.
