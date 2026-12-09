@@ -38,7 +38,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun \
 
 - **Short regression screen (`--short`)**:
 
-`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 21 recorded generations are present. `bloodmage/all` needs the CoA PR `#15339`, which adds Bloodmage (class 20) to `FINISHED_CLASSES`: until it merges, a checkout of `main` refuses this map with `records name no finished generation: bloodmage/all`, so remove that key from a copy of `records.json` or use the records commit from before it was added:
+`rerun --short` refuses to start (exit 2) if any selected finished generation is missing from `records.json`. All 22 recorded generations are present. `bloodmage/all` needs the CoA PR `#15339` (adding Bloodmage class 20 to `FINISHED_CLASSES`), and `chronomancer/all` belongs to the unmerged branch `feat/chronomancer-conformance`: until each lands, a checkout without that class refuses this map with `records name no finished generation: ...`, so remove missing keys from a copy of `records.json` or check out the matching records commit:
 
 ```sh
 python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
@@ -47,7 +47,7 @@ python -B apps/coa-gameplay-test/conformance/conformance.py rerun --short \
 
 `--class <CLASS_ID>` still narrows a short rerun to selected finished classes.
 
-## Coverage and provenance (21 / 21 generations, `bloodmage/all` waiting on PR `#15339`)
+## Coverage and provenance (22 / 22 generations, `bloodmage/all` waiting on PR `#15339`, `chronomancer/all` on an unmerged branch)
 
 All verdicts in this snapshot were measured against the server `Spell.dbc` set with SHA-256 `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`, except `bloodmage/all`, measured against the 2026-12-09 set (`e264f6855ee33141ba471904545924720df2636d2fe84830428509b151d7ba39`, which differs from the previous set in strings only).
 
@@ -64,6 +64,7 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
 | 19 | `templar/stack` | `records/templar-stack` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 53 | 40 | Present |
 | 20 | `bloodmage/all` | `records/bloodmage-all` | Bloodmage long run (`20261209-135551`) | 2026-12-09 | `1d9b7d622361+` | `e9559f6db006` | `86f859fcaada` | 3,434 | 2,022 | Present (single run, see caveats) |
 | 21 | `ranger/all` | `records/ranger-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,681 | 2,240 | Present |
+| 22 | `chronomancer/all` | `records/chronomancer-all` | Chronomancer final full run (`20261209-145903`) | 2026-12-09 | `11695d65a4d3` | `3138e4bf6715` | `cda7dabc1b23` | 2,781 | 1,857 | Present (unmerged branch, see caveats) |
 | 23 | `necromancer/all` | `records/necromancer-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 2,646 | 3,735 | Present |
 | 24 | `pyromancer/all` | `records/pyromancer-all` | Pyromancer final full run (`20261208-090625`) | 2026-12-08 | `78f945bb978c` | `136f2dc7a27e` | `22f70e9b177f` | 3,204 | 2,351 | Present (see caveats) |
 | 25 | `cultist/all` | `records/cultist-all` | `tinker-class-end-2` | 2026-12-06 | `12b87936af97` | `716054a1a177` | `5b9dbc0bf5b6` | 3,201 | 1,923 | Present |
@@ -121,7 +122,15 @@ All verdicts in this snapshot were measured against the server `Spell.dbc` set w
   - Worldserver SHA-256: `86f859fcaadaabe6f3ddb0fad731144a15f6a3d4919188b70bb953834a2167d5`
   - `Spell.dbc` SHA-256: `e264f6855ee33141ba471904545924720df2636d2fe84830428509b151d7ba39`
 
+- **`chronomancer/all`** (final full run of class 22: `verify_all.py` gameplay stamp `20261209-145903`, 1,857 scenarios, 1,857 passed, 0 failed; compare output `compare/`, 2,781 verdicts over 2,466 labels):
+  - Generation & server commit: `11695d65a4d30e6d1bf0e3b30430d43d57d5d93d` (`feat/chronomancer-conformance`; finishing head `65200caa6040d2ac89d84eecc9eac8a28b2fad5c`, no `src` or `chronomancer.json` change after `11695d65a4d3`)
+  - Base `origin/main`: `3138e4bf6715d89e5c640ad3e79389992002bb8a`
+  - Worldserver SHA-256: `cda7dabc1b23a1316e9442b807446ff0a4b52b7ba812d9aa2824634a3e2bf3c1`
+  - `Spell.dbc` SHA-256: `4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7`
+
 ## Known caveats
+
+- **`chronomancer/all` is one full run on the final build** (owner choice, 2026-12-09): 392 claims, 392 behaviour, 0 data, 0 unproven (`ok=2278`, `alert=13`, `insufficient_trials=0`). None of the 13 `alert` labels is cited by any claim. The run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with all 1,857 scenarios passed. Recorded on `feat/chronomancer-conformance` (`11695d65a4d3`, finishing commit `65200caa6040`) before the branch was pushed.
 
 - **`bloodmage/all` is a single long run recorded after the class merged** (owner request, 2026-12-09): Bloodmage's conformance merged via `#13970`, but the class was never listed in `FINISHED_CLASSES` and had no record. This run regenerates the class from `origin/main` `e9559f6db0` on the 2026-12-09 DBC set: 2,222 `ok`, 68 `alert`, 17 `insufficient_trials`. The run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with every scenario passed. The commit carries a `+` because `snapshots.py` already listed Bloodmage when the worldserver was built; no server source differed from the base.
 - **`pyromancer/all` is one full run on the final head** (owner choice, 2026-12-08): 404 claims, 404 behaviour. It holds 30 `alert` verdicts that no claim cites, and the run's `VERIFY ALL` line is `INCOMPLETE` (exploratory scenarios only), with every scenario passed. Recorded before the class branch was pushed; PR `#15263` merged on `2026-12-08` as `36eb9b46b5`.
