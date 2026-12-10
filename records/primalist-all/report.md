@@ -1,17 +1,17 @@
 # Class conformance: Primalist (class 31)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/primalist-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/primalist-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2760 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2903 |
+| ok | 2902 |
 | tolerated | 2 |
-| alert | 50 |
+| alert | 51 |
 | unreadable | 181 |
 | unmodelled | 427 |
 | ambiguous_tooltip | 13 |
@@ -306,7 +306,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 806549 | Savage Frenzy (pet attack speed +30%) | 10 | 0 | 0 | 1 | 1 | 0 | 0 | 4 | 0 | 0 | 0 |
 | 806552 | Bring Me Their Bones (5-stack burst ignores Armor) | 8 | 0 | 0 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 0 |
 | 806559 | Rexxar's Might (bleed duration $806562d = 6000 ms) | 6 | 0 | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 806583 | Stone Skin (control: non-Seismic/Geode Mountain Hammer 681424 does not scale with parry rating) | 7 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 806583 | Stone Skin (control: non-Seismic/Geode Mountain Hammer 681424 does not scale with parry rating) | 6 | 0 | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807334 | Flourishing Growth (does not stack with Battle Screech 705070 in spell_group 1133) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807432 | Seismic Grasp (shared category-89 cooldown refuses Seismic Crash) | 11 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807466 | Nature's Blessing (HoT lasts 9 sec) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

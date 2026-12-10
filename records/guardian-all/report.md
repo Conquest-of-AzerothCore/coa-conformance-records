@@ -1,15 +1,15 @@
 # Class conformance: Guardian (class 18)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/guardian-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/guardian-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 1666 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 1771 |
+| ok | 1770 |
 | tolerated | 2 |
 | alert | 74 |
 | unreadable | 42 |
@@ -17,7 +17,7 @@
 | ambiguous_tooltip | 16 |
 | insufficient_trials | 12 |
 | unmeasured | 24 |
-| measured | 126 |
+| measured | 127 |
 | closed | 15 |
 | not_measured | 11 |
 
@@ -100,7 +100,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 520835 | Champion's Presence (Worn Out holds on the ally at 299.7 s and has ended at 300.3 s) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 524694 | Valiant Warrior (a critical Ram strikes again for 100% of the damage dealt, roll forced) | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 524885 | Shield Training (block rating from Strength) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 524932 | Valorous Strikes (572714 lasts 15 sec) | 6 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 524932 | Valorous Strikes (572714 lasts 15 sec) | 5 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 0 | 0 |
 | 531515 | Lionheart (control: Shield of Denial strikes 2 additional enemies without it) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560093 | Bloodletter (two dodged swings inside 2 seconds modify the cooldown once: 1 s internal cooldown) | 2 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560410 | The Green Tower 560410 (Tower Formation effectiveness +25%: tower_armor) | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |

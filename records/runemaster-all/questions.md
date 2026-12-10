@@ -86,7 +86,7 @@ Readings:
 - Weapon Engraving: Air 653226: expects 2000 (change +1000), test server 1000: does not match the test server
 - Weapon Engraving: Air 653256: expects 2000 (change +1000), test server 1000: does not match the test server
 - Weapon Engraving: Air 653257: expects 2000 (change +1000), test server 1000: does not match the test server
-- Weapon Engraving: Air 653222: expects 3934 (change +1967), test server 1817: does not match the test server
+- Weapon Engraving: Air 653222: expects 3834 (change +1917), test server 1892: does not match the test server
 - Air Engraving 653225: expects 60 (change +30), test server 60: matches the test server
 - Weapon Engraving: Air 653226: expects 2 (change +1), test server 1: does not match the test server
 - Weapon Engraving: Air 653256: expects -40 (change -20), test server -20: does not match the test server
@@ -102,7 +102,7 @@ To settle: Residual Power names Weapon Engraving: Air 653222, but its modifier c
 To settle: Residual Power names Weapon Engraving: Air 653226, but its modifier changed spell_modifier of Air Engraving 653225 by +1000 and of Weapon Engraving: Air 653226 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653226 changes as the tooltip says, would settle it.
 To settle: Residual Power names Weapon Engraving: Air 653256, but its modifier changed spell_modifier of Air Engraving 653225 by +1000 and of Weapon Engraving: Air 653256 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653256 changes as the tooltip says, would settle it.
 To settle: Residual Power names Weapon Engraving: Air 653257, but its modifier changed spell_modifier of Air Engraving 653225 by +1000 and of Weapon Engraving: Air 653257 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653257 changes as the tooltip says, would settle it.
-To settle: Residual Power names Weapon Engraving: Air 653222, but its modifier changed spell_effect_value of Air Engraving 653225 by +1967 and of Weapon Engraving: Air 653222 by -150 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653222 changes as the tooltip says, would settle it.
+To settle: Residual Power names Weapon Engraving: Air 653222, but its modifier changed spell_effect_value of Air Engraving 653225 by +1917 and of Weapon Engraving: Air 653222 by -25 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653222 changes as the tooltip says, would settle it.
 To settle: Residual Power names Weapon Engraving: Air 653226, but its modifier changed spell_effect_value of Air Engraving 653225 by +1 and of Weapon Engraving: Air 653226 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653226 changes as the tooltip says, would settle it.
 To settle: Residual Power names Weapon Engraving: Air 653256, but its modifier changed spell_effect_value of Air Engraving 653225 by -20 and of Weapon Engraving: Air 653256 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653256 changes as the tooltip says, would settle it.
 To settle: Residual Power names Weapon Engraving: Air 653257, but its modifier changed spell_effect_value of Air Engraving 653225 by +1 and of Weapon Engraving: Air 653257 by +0 here. A reference log with Residual Power learned, showing whether Weapon Engraving: Air 653257 changes as the tooltip says, would settle it.

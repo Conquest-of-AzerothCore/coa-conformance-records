@@ -1,23 +1,23 @@
 # Class conformance: Felsworn (class 14)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/felsworn-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/felsworn-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 4862 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2107 |
+| ok | 2116 |
 | tolerated | 4 |
-| alert | 51 |
+| alert | 42 |
 | unreadable | 15 |
 | unmodelled | 255 |
 | ambiguous_tooltip | 4 |
-| insufficient_trials | 2 |
-| unmeasured | 5 |
-| measured | 138 |
+| insufficient_trials | 1 |
+| unmeasured | 4 |
+| measured | 140 |
 | closed | 35 |
 | not_measured | 61 |
 
@@ -46,7 +46,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 300477 | Nether Spirit (Spirit read under the fixture buff) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300478 | Cursed Flames (can occur only once every 5 seconds) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 300480 | Infernal Summoner (Infernal swing reset rate) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 300483 | Chaotic Intuition (stacks cap at 10) | 9 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 300483 | Chaotic Intuition (stacks cap at 10) | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300484 | Fel Blades (debuff lasts 10 s, absent at 10400 ms) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300485 | Consumed By Fel (Immolation Aura tick interval) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300489 | Archimonde's Wrath (Assault critical strike share rises by 5 points at 50 Energy) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -99,10 +99,10 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 535604 | Fel Rift: Mannoroc Coven (grouped ally teleports to Z 70.474) | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 535605 | Fel Rift: Dark Whisper Gorge (grouped ally teleports to Z 857.268) | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 547211 | Twin Slice (requires both weapons: refused when weapon destroyed) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 552210 | Manafeed | 8 | 0 | 4 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 4 |
+| 552210 | Manafeed | 12 | 0 | 0 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 4 |
 | 552213 | Manafeed (usable while moving) | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 555277 | Sculptor of Doom (Ruin is instant cast, read of the live cast) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 555738 | Fury Unleashed (a strike every second) | 36 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 555738 | Fury Unleashed (a strike every second) | 37 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 560057 | Chaos Soldier (Sargeron Smite critical strike chance) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560284 | Infernal (Inner Demon: Infernal gone 16100 ms) | 13 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 560503 | Straight to the Nether (carve_heal) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -183,7 +183,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 707846 | Outland Slaver (Twin Slice damage unchanged) | 21 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 8 | 4 | 0 |
 | 707901 | Bane of Fire (1 Bane per target: replaces Bane of Power) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 707902 | Bane of Power (1 Bane per target: replaces Bane of Fire) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 707903 | Bane of Frailty (1 Bane per target: replaces Bane of Fire) | 18 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 707903 | Bane of Frailty (1 Bane per target: replaces Bane of Fire) | 20 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 707907 | Burning Rage (Immolation Aura health cost) | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 712483 | Bane of Betrayal (1 Bane per target: replaces Bane of Chaos) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800029 | Vengeful Pact | 18 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 12 |
@@ -192,7 +192,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 800203 | Felbreak (a higher Spirit drains more mana) | 9 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800204 | Felhoof Charge (damage, attack power contrast) | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800206 | Carve (end slash with both weapons, damage rising with the channel length) | 20 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 800207 | Immolation Aura | 27 | 0 | 4 | 0 | 1 | 0 | 0 | 0 | 4 | 0 | 0 |
+| 800207 | Immolation Aura | 27 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 800209 | Demonic Will (Holy damage taken) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800210 | Felrend | 21 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800212 | Illidari Intuition | 20 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -236,7 +236,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 804610 | Reckless Assault (Twin Slice damage control: not slowed) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 804611 | Azzinoth's Rage 804611 (armor penetration 10%) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804613 | Doomstride (the resist occurs at most once every 10 sec) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 804758 | Betrayer's Inclinations (Betrayer's Blow stuns Demon target for 2 sec) | 10 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 804758 | Betrayer's Inclinations (Betrayer's Blow stuns Demon target for 2 sec) | 11 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804764 | Legionfel Pact (1 Pact per caster: replaces Slayer's Pact, Q-fs-ex-5) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 804822 | Vengeance Is Mine (Twin Slice damage under the aura earned by dodged swings) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
 | 804823 | Tyrannical Resolve (the closing Felfire Blast deals more after more hits) | 11 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |

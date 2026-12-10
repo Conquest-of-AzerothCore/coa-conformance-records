@@ -1,17 +1,17 @@
 # Class conformance: Reaper (class 30)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/reaper-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/reaper-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 1757 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 1733 |
+| ok | 1736 |
 | tolerated | 3 |
-| alert | 28 |
+| alert | 25 |
 | unreadable | 46 |
 | unmodelled | 194 |
 | ambiguous_tooltip | 38 |
@@ -63,7 +63,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 500584 | This Is My Domain (inside Harvesting Grounds +30 more) | 6 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 6 | 0 | 0 |
 | 500631 | Reliquary of the Lost (Soul Bolt damage, +1000 attack power: the $AP*.4 term) | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500646 | Soul Strike (heals 10% of missing health) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 502994 | Deathwind (cloud lasts 10 sec) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 502994 | Deathwind (cloud lasts 10 sec) | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503531 | Dreadwake (damage, +1000 attack power through the normalized weapon roll) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 504011 | Crow's Harvest | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 504012 | Soul Harvest (heals for 100% of the damage dealt) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -124,7 +124,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 573041 | Behemoth (armor penetration rating 10% of Strength) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573050 | Soul Harvest blast (+1000 spell power, claims 63 and 209) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573053 | Deathchaser (tick, +1000 attack power) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 573071 | Withering Touch (Runic Power at most 300 per cast) | 13 | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 573071 | Withering Touch (Runic Power at most 300 per cast) | 15 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573303 | Reap (Runic Power at most 130 per cast) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573316 | Soulrend | 31 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573425 | Haunt (visage gone after 10 sec) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -227,11 +227,11 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 805194 | Lord of Death (third target x1.5625) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805195 | The Jailer's Call (+1000 attack power, target below 20%) | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 805196 | Soulrot (end damage with 4 stacks) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 805198 | Ruin (Doomrend on a Ruin target: haste +15%) | 9 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 805198 | Ruin (Doomrend on a Ruin target: haste +15%) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805203 | Mawborn (disarm duration -20%) | 3 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805204 | Maw Knight (Doomrend crit +5%) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805205 | Darkrend Scythe (bleed ticks every 2 sec) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 805258 | Wraithblade | 27 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 805258 | Wraithblade | 28 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805708 | Shudder Scythe (per-cast damage above Murder at 1374 attack power) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805716 | Spectral Warden (the Reaper gains threat once the Warden hit the dummy) | 14 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 805717 | Requiem | 25 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

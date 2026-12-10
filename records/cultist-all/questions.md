@@ -56,13 +56,10 @@ Readings:
 - Black Blood 804113: expects 1015 (change +15), test server 1015: matches the test server
 - Black Blood 804153: expects 1015 (change +15), test server 1015: matches the test server
 - Black Blood 807638: expects 1015 (change +15), test server 1015: matches the test server
-- Gaze of C'Thun 502141: expects 265 (change +15), test server 247: does not match the test server
-- Black Blood 807638: expects 15 (change +15), test server 15: matches the test server
 
 To settle: Prophetic Compulsion names Gaze of C'Thun 502141, but its modifier changed spell_modifier of Black Blood 804113, Black Blood 804153, Black Blood 807638 by +15 and of Gaze of C'Thun 502141 by +0 here. A reference log with Prophetic Compulsion learned, showing whether Gaze of C'Thun 502141 changes as the tooltip says, would settle it.
-To settle: Prophetic Compulsion names Gaze of C'Thun 502141, but its modifier changed spell_effect_value of Black Blood 807638 by +15 and of Gaze of C'Thun 502141 by -3 here. A reference log with Prophetic Compulsion learned, showing whether Gaze of C'Thun 502141 changes as the tooltip says, would settle it.
 
-Checks: `300264 e0 spell_modifier 502141`, `300264 e0 spell_effect_value 502141`
+Checks: `300264 e0 spell_modifier 502141`
 
 ## Glimpse of Madness (500719, 500767)
 

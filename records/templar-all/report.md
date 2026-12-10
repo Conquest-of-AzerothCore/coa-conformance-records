@@ -1,8 +1,8 @@
 # Class conformance: Templar (class 19)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/templar-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/templar-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2333 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
@@ -10,15 +10,15 @@
 | status | count |
 |---|---|
 | ok | 2314 |
-| tolerated | 15 |
-| alert | 4 |
+| tolerated | 13 |
+| alert | 5 |
 | unreadable | 0 |
-| unmodelled | 129 |
-| ambiguous_tooltip | 0 |
+| unmodelled | 130 |
+| ambiguous_tooltip | 1 |
 | insufficient_trials | 0 |
 | unmeasured | 0 |
 | measured | 128 |
-| closed | 112 |
+| closed | 111 |
 | not_measured | 50 |
 
 ## Known modifiers
@@ -76,7 +76,7 @@ Measured and reported, never used to explain a deviation.
 | 500678 | Testament of Fortitude | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 500688 | Spiritual Ascension | 16 | 0 | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 500694 | Force of Golganneth | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 501562 | Righteous Upheaval | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 501562 | Righteous Upheaval | 28 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501606 | Testament of Faith (Sacred Restraint) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503141 | Chastise | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 504107 | Divine Fury | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -84,7 +84,7 @@ Measured and reported, never used to explain a deviation.
 | 504807 | One With The Light | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
 | 504808 | Paladin Training | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 520009 | Paladin Training | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 0 |
-| 520017 | Light's Echo | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 520017 | Light's Echo | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
 | 520032 | Teachings of the Cathedral (crit rate, pooled) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520034 | Pious Sweep | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 520442 | Upheave! | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -196,11 +196,11 @@ Measured and reported, never used to explain a deviation.
 | 707853 | Holy Edge (Rank 2, Scarlet Hammer) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 712346 | Sacred Oath | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 712437 | Justice | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 712466 | Courage (Rank 2, movement speed) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 712466 | Courage (Rank 2, movement speed) | 4 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 712677 | Conviction | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 712678 | Patience | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800424 | Absolution | 24 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 801165 | Temple Guardian | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 801165 | Temple Guardian | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801202 | Battlepriest | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 |
 | 801204 | Bells of Light | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801205 | Tranquil Circle | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
@@ -226,7 +226,7 @@ Measured and reported, never used to explain a deviation.
 | 803792 | Temple Guardian (charges and recharge) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 803842 | Bells of Light | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 803844 | Chakra of Light | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 1 | 0 |
-| 803872 | Blade of Faith | 36 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 803872 | Blade of Faith | 37 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 803893 | Libram of Consecration | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804228 | Testament of Resolve (mind control) | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 804571 | Transcendent Guardian | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -236,7 +236,7 @@ Measured and reported, never used to explain a deviation.
 | 804897 | Transcending Strikes | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 804903 | Oath: Holy Cleave (under Combat Training) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804904 | Oath: Righteous Lunge | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804906 | Condemn | 40 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| 804906 | Condemn | 41 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | 804912 | Parry Dance | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 804914 | Beckon | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 804927 | Lorescribe | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -275,7 +275,7 @@ Verdicts of the passive effects by measurement family.
 | P2 | 61 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 14 | 0 | 0 |
 | P3 | 7 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P4 | 14 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| P5 | 0 | 0 | 0 | 0 | 18 | 0 | 0 | 0 | 0 | 58 | 0 |
+| P5 | 0 | 0 | 0 | 0 | 19 | 0 | 0 | 0 | 0 | 57 | 0 |
 | P6 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | 0 | 0 | 9 | 0 |
 | P7 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -299,13 +299,13 @@ A tooltip number the client showed a player at a stated attack power and spell p
 
 | spell | token | player value | ap | sp | band at ap/sp | measured | status |
 |---|---|---|---|---|---|---|---|
-| 500694 | ${$803153m1+$803153ppl1+$AP*0.25+$sph*.25} | 672 | 916 | 493, 204 | 590-662.25 | 388 | alert |
+| 500694 | ${$803153m1+$803153ppl1+$AP*0.25+$sph*.25} | 672 | 916 | 493, 204 | 590-662.25 | 390 | alert |
 | 524739 | ${$524740m1+$524740ppl1+$sph*1+$AP*1} | 2953 | 916 | 493, 204 | 2626-2915 | 1819 | alert |
 | 527023 | ${$527270m3+$527270ppl3+$AP*.2+$sph*.4} | 384 | 916 | 204 | 383.8 | 181 | alert |
-| 705300 | ${$707111m3+$707111ppl3+$AP*.12} | 251 | 916 | n/a | 250.92 | 179 | alert |
+| 705300 | ${$707111m3+$707111ppl3+$AP*.12} | 251 | 916 | n/a | 250.92 | 178 | alert |
 | 801441 | ${$804148m1+$804148ppl1} | 188 | 916 | n/a | 188 | 189 | ok |
 | 801465 | ${$m1+$ppl1+$AP*2} | 2208 | 916 | n/a | 2132 | 926 | alert |
-| 804930 | ${$801546m1+$801546ppl1+$AP*0.2+$sph*0.5} | 644 | 916 | 493, 204 | 491.8-636.3 | 269 | alert |
+| 804930 | ${$801546m1+$801546ppl1+$AP*0.2+$sph*0.5} | 644 | 916 | 493, 204 | 491.8-636.3 | 268 | alert |
 
 ## Not measured: CalcValue reads of effects whose amount a CalcAmount hook sets
 

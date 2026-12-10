@@ -1,17 +1,17 @@
 # Class conformance: Starcaller (class 26)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/starcaller-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/starcaller-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2065 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 1944 |
-| tolerated | 0 |
-| alert | 178 |
+| ok | 1945 |
+| tolerated | 1 |
+| alert | 176 |
 | unreadable | 141 |
 | unmodelled | 337 |
 | ambiguous_tooltip | 3 |
@@ -45,7 +45,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 300256 | Moonwalk (movement speed by day (hour 12, control)) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300258 | Protected by the Stars (disarm duration -25%) | 7 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300259 | Constellation Barrier (Physical damage taken unchanged) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 300262 | Universal Power (Aspect of the Cosmos slow stacks 3 times) | 0 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 300262 | Universal Power (Aspect of the Cosmos slow stacks 3 times) | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300772 | Cosmic Strides (the speed lasts 4 sec) | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300876 | Elune's Blessing group stack cap (with Monster Hunting 300872) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300989 | Lunar Anomaly (Lunar Lance deals 50% increased damage) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -63,7 +63,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 502297 | Shooting Star (movement speed +90%) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 502339 | Lunar Lance (restores 8% maximum mana per star, energize events) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503027 | Moonwell Splash (Lunar Eclipse: no longer casting 600 ms after the cast start) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 503583 | Moonlight Ripple (Celestial Aegis mana cost -10%) | 2 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 503583 | Moonlight Ripple (Celestial Aegis mana cost 30% -> 20% of maximum mana) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503584 | Continual Starfall (one stack grants 3% melee haste) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503637 | Dance In The Starlight (Blanket of Stars cooldown -10 sec) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 503639 | Starcovered Night (Blanket of Stars lasts 4 sec longer) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
@@ -101,7 +101,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 561344 | Celestial Prowess (crit_starfire) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | 563725 | Arrow of the Goddess (control: without Lunar Combatant the same spell power adds nothing to the hit) | 15 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570124 | Grace of the Moon (lasts 30 minutes) | 5 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 570217 | Eclipse of Fury | 20 | 0 | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 570217 | Eclipse of Fury | 18 | 0 | 7 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570221 | Eclipse of Fury (enemy attack power -142) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570231 | Reverse Magic (the aura lasts 3 sec) | 5 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572221 | Enduring Hunt (30%) Trueshot damage +30% | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 |
@@ -230,7 +230,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 800394 | New Moon (damage dealt applies a Scattered Star 25% of the time) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800474 | Explosive Moonlight (ranged attack power from Intellect) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800496 | Celestial Strike | 30 | 0 | 10 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 800497 | Starcall | 25 | 0 | 0 | 5 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 800497 | Starcall | 24 | 1 | 0 | 5 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 800501 | Stellar Drift (the enemy ends up far from the caster) | 12 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800504 | Eclipsing Arrows (the mark lasts 20 seconds) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800505 | Shooting Star | 28 | 0 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -279,7 +279,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 804733 | Rippling Moonwater (stacks up to 5 times) | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804735 | Rippling Moonwater (Moonwater control: no damage dealt, no heal) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804739 | Moonwell (control: Full Moon does not carry New Moon Hidden 800385) | 15 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 805356 | Aspect of the Huntress (a proc applies one Scattered Star) | 17 | 0 | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 805356 | Aspect of the Huntress (a proc applies one Scattered Star) | 18 | 0 | 0 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805433 | Moonlit Bulwark (usable while stunned) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805437 | Pulverizing Blade (a stack applied at 300 more Intellect adds 10% of it to the Starsunder hit) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805439 | Shadowsong's Mandate (critical strikes trigger Warden's Blade 40% of the time) | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -312,7 +312,7 @@ Verdicts of the passive effects by measurement family.
 
 | family | ok | tolerated | alert | unreadable | unmodelled | ambiguous_tooltip | insufficient_trials | unmeasured | measured | closed | not_measured |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 126 | 0 | 46 | 0 | 44 | 3 | 0 | 2 | 118 | 0 | 0 |
+| P1 | 128 | 0 | 44 | 0 | 44 | 3 | 0 | 2 | 118 | 0 | 0 |
 | P2 | 30 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 24 | 0 | 0 |
 | P3 | 5 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |

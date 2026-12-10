@@ -1,22 +1,22 @@
 # Class conformance: Sun Cleric (class 27)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/sun_cleric-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/sun_cleric-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 3988 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2967 |
-| tolerated | 2 |
+| ok | 2966 |
+| tolerated | 4 |
 | alert | 7 |
 | unreadable | 287 |
 | unmodelled | 386 |
 | ambiguous_tooltip | 18 |
 | insufficient_trials | 0 |
-| unmeasured | 2 |
+| unmeasured | 1 |
 | measured | 112 |
 | closed | 23 |
 | not_measured | 80 |
@@ -94,7 +94,7 @@ Measured and reported, never used to explain a deviation.
 | 302914 | Arbiter of Light (Vow of Light aura is up in the Vow arm) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500141 | Radiant Cascade | 0 | 0 | 0 | 18 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500143 | Illumination | 0 | 0 | 0 | 24 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 500146 | Dawnsear | 5 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
+| 500146 | Dawnsear | 4 | 1 | 0 | 8 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | 500147 | Daybreak | 0 | 0 | 0 | 12 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500152 | Solar Invocation: Ascension | 8 | 0 | 4 | 4 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500154 | Horusath Blast | 24 | 0 | 0 | 9 | 0 | 9 | 0 | 0 | 4 | 0 | 0 |
@@ -246,7 +246,7 @@ Measured and reported, never used to explain a deviation.
 | 800611 | Gavel of Light | 53 | 0 | 0 | 14 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800612 | Champion of the Sun (Holy strike amount is 100% of the auto attack damage) | 7 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800614 | Gavel of Grace | 41 | 0 | 0 | 1 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 800617 | Gavel of Wrath | 21 | 0 | 0 | 6 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 800617 | Gavel of Wrath | 20 | 1 | 0 | 6 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800622 | Chosen of the Light (reactive heal 706442 can only occur once per application) | 12 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800624 | Injunction (taunt aura lasts 3 sec) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800626 | Glorious Execution | 18 | 0 | 0 | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -280,7 +280,7 @@ Measured and reported, never used to explain a deviation.
 | 804628 | Suncharged release (by the end of the duration) | 9 | 2 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804629 | Spears of Glory (the instant Dawnsear lasts its 10 s) | 7 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 804630 | Herald of Dawn (attackers swing under the Solar Flare) | 16 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804632 | Flames of Absolution (radius edge around the struck target: 5 yd plus both object sizes, 10% bracket) | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 804632 | Flames of Absolution (radius edge around the struck target: 5 yd plus both object sizes, 10% bracket) | 11 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804751 | Hammer of Kings (first tick at +20000 spell power) | 11 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805267 | Gleaming Armor (spell damage taken at 100% health) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
 | 805301 | Holy Form (control without the form: no extra heal 807994, no Redeemer) | 14 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |

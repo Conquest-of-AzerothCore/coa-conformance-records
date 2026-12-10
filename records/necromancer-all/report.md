@@ -1,17 +1,17 @@
 # Class conformance: Necromancer (class 23)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/necromancer-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/necromancer-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 3735 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 1825 |
+| ok | 1824 |
 | tolerated | 2 |
-| alert | 50 |
+| alert | 51 |
 | unreadable | 165 |
 | unmodelled | 362 |
 | ambiguous_tooltip | 28 |
@@ -184,7 +184,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 704724 | Deadly Bond (free within 6 sec, forced roll) | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704729 | Ner'zhul's Blessing (maximum Runic Power) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705745 | Harrowing Winds (radius edge around the primary target) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 705746 | Life For Power (shield lasts) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 705746 | Life For Power (shield lasts) | 4 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 705747 | Harvest Plague zombie (lifetime) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 705750 | Frost Runes (lasts 12 sec) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705752 | Tears of Lordaeron (periodic crit gives no direct reward) | 6 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -1,21 +1,21 @@
 # Class conformance: Witch Hunter (class 15)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/witch_hunter-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/witch_hunter-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 4905 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2309 |
+| ok | 2318 |
 | tolerated | 7 |
-| alert | 45 |
+| alert | 42 |
 | unreadable | 131 |
 | unmodelled | 347 |
 | ambiguous_tooltip | 14 |
-| insufficient_trials | 3 |
+| insufficient_trials | 2 |
 | unmeasured | 5 |
 | measured | 127 |
 | closed | 34 |
@@ -82,7 +82,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 520062 | Damnation | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520217 | Damnation (damage rising with the Rage consumed) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520270 | Darkflock | 20 | 0 | 0 | 5 | 1 | 0 | 0 | 0 | 5 | 0 | 0 |
-| 520277 | Shadowstorm (leeched heal at 20000 spell power) | 9 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 520277 | Shadowstorm (leeched heal capped at 25% max health) | 9 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520548 | Enchanted Bolts (Armor penetration on Burrow Bolt) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520593 | Relentless (Witchbane hits an additional nearby enemy) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520670 | Bolt and Dash (buff duration) | 15 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -102,7 +102,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 562225 | Night Hunter (daytime control: no stealth detection boost at hour 12) | 4 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 562390 | Brand of the Profane (ranged hit chance +2%, pooled) | 22 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 562573 | Brand of the Condemned (replaces Brand of the Profane 562390) | 10 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 570726 | Rampaging Hounds (hound melee cleaves 1 additional enemy) | 0 | 0 | 1 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 570726 | Rampaging Hounds (hound melee cleaves 1 additional enemy) | 1 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572298 | Dark Tonic exclusivity | 6 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 572306 | Purge Evil (removes enemy enrage while keeping non-enrage Magic buff) | 3 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572530 | Lethal Pursuit (Shadow Rage stacks) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -160,7 +160,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 680585 | Dark Aura (does not stack with Prayer of Shadow Protection R2 39374) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 680599 | Foresight (Dawn Blade critical rate against Undead) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 680611 | Secret Society r1 (Shadow crit chance) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 680615 | Noctis Blade (heals for 70% of the damage dealt) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 680615 | Noctis Blade (heals for the damage dealt) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681092 | Resilient to Darkness | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 681093 | No Regrets (March of the Black King armor) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681095 | March of the Black King | 28 | 0 | 0 | 7 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -182,7 +182,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 681329 | Brushin' Off The Dusk r1 (extra strikes) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 |
 | 681340 | Dark Power (Stamina) | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681341 | Flexible Fighter (Agility) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 681350 | Stake (armored contrast, non-ignoring physical control) | 5 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 681350 | Stake (armored contrast, non-ignoring physical control) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681411 | Sinner (Torchlight damage) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681442 | Greater Witching Edict (cross-class spell power exclusivity vs 575045) | 9 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681445 | Inquisitor's Trap (silence duration on the fired enemy) | 7 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -200,7 +200,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 705456 | Sharpshooter (maximum mana of the caster) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705463 | Coordinated Killing (Shadow Rage duration) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 705465 | Dark Ranger rank 1 (Lesser Shadow Hound Shadow strike damage) | 2 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 705467 | Expert Shot (Shadowblast damage) | 8 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 705467 | Expert Shot (Shadowblast damage) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705477 | Houndfeeder (Shadowhound critical strike chance) | 4 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 0 |
 | 705478 | Burned Alive (critical strike chance above 20% health, contrast) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705480 | Searing Hilt (melee haste) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -253,7 +253,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 802013 | Vicious Mockery (no 501383 Shadow damage on Mechanical non-Demon/Undead) | 11 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802019 | Purifier's Edge | 21 | 0 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802020 | Dusk Blade rank 1 (a Shadow absorb still applies) | 22 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 802024 | Dawn Blade | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 802024 | Dawn Blade | 16 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802138 | Gaze of the Black Knight (party damage transfer) | 17 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802139 | Darkslayer's Lantern interrupt | 8 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802140 | Fiery Judgement | 16 | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -265,7 +265,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 802277 | Pyro Tonic (only one Tonic active) | 15 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802278 | Witchblood Tonic exclusivity | 19 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802279 | Surging Tonic | 12 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 802280 | Noctis Blade | 15 | 0 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 802280 | Noctis Blade | 20 | 0 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802281 | Infiltrate (hostile shifts to neutral while friendly NPC stays friendly) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802308 | Surging Tonic (replaces Holy Water Tonic self-buff 803535) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802434 | Purifier's Edge (off-hand strike) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -276,7 +276,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 804024 | Slayer of Darkness (Holy hit) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 804026 | Silver Bolts (Darkslayer control, trap) | 19 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 804051 | Witching Idol (party pulse dispel) | 11 | 0 | 0 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804068 | Slayer's Mark (ranged attack power of attackers, Tormentor periodic total) | 33 | 0 | 0 | 1 | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
+| 804068 | Slayer's Mark (ranged attack power of attackers, Tormentor periodic total) | 33 | 0 | 1 | 1 | 2 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 804179 | Darkslayer | 19 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804185 | Evil Never Sleeps (day haste) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804187 | Hail of Gunfire (ranged haste) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

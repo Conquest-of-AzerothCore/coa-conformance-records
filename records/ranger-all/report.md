@@ -1,22 +1,22 @@
 # Class conformance: Ranger (class 21)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/ranger-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/ranger-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2240 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2036 |
+| ok | 2031 |
 | tolerated | 10 |
 | alert | 72 |
 | unreadable | 13 |
 | unmodelled | 254 |
 | ambiguous_tooltip | 49 |
 | insufficient_trials | 2 |
-| unmeasured | 26 |
+| unmeasured | 31 |
 | measured | 179 |
 | closed | 27 |
 | not_measured | 13 |
@@ -93,7 +93,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 532261 | Guidance (+1% Physical damage with one Dragonhawk) | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 534605 | Feral Pressure (the caster takes its own threat again after the 4 s window) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 547205 | Hunting Shot (ricochets between three enemies among six) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 557325 | Outmaneuver (Decoy Strike returns the caster to the decoy) | 21 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 557325 | Outmaneuver (Decoy Strike returns the caster to the decoy) | 20 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 557333 | Bushwhack (the caster appears 2 yd behind the target) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 560339 | Sly (Woodland Adept cooldown -10% per Advantage stack: 3 stacks, 180 s to 126 s) | 7 | 0 | 0 | 0 | 3 | 19 | 0 | 0 | 4 | 0 | 0 |
 | 560340 | Elusive Character (damage +10% after leaving Elude) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -118,7 +118,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 561315 | Rusty Shiv (lasts 10 s) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 561320 | Heightened Senses (Adrenaline Rush speed +60%) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 561395 | Falcon Scout (summons a falcon) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 562301 | Befriend Beast (the first beast stays befriended after a second cast) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 562301 | Befriend Beast (the first beast stays befriended after a second cast) | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
 | 570014 | Brutal Shot (damage, +1000 ranged attack power) | 6 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570015 | Woodland Adept (net movement speed 1.00: the Elude penalty applies with the bonus) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570737 | Pecking (a forced proc strikes its target and the two nearest enemies, never a fourth) | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -203,7 +203,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 800083 | Wild Strike | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800084 | Briar Veil (a dodge restores 2% maximum health) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800086 | Horn of War (generates 3 Focus every 1 sec) | 11 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 800088 | Horn of Perseverance (the aura lasts 30 s: held at 28.6 s, gone by 31.6 s) | 27 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 800088 | Horn of Perseverance (the aura lasts 30 s: held at 28.6 s, gone by 31.6 s) | 25 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | 0 |
 | 800093 | Hookshot cooldown cut by a pull: an attempt 300 ms before the reduced cooldown is still refused | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800150 | Forest Herald (no green Dreamflower from a Skirmish cast out of combat, 20% in combat) | 6 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 800260 | Poison Quiver (one stack ticks 57 with +1000 ranged attack power) | 9 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |

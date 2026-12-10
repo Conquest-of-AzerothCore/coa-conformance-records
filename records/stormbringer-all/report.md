@@ -1,22 +1,22 @@
 # Class conformance: Stormbringer (class 16)
 
-- Manifest: `.cache/conformance/stormbringer-final/manifest.json`
-- Results: `.cache/verify-all/20261208-134500`
-- Build judged: commit 3d1053246321, worldserver sha256 0e302eb9361b18479c10487681c62bf4ca6a76e369d639d4be1f679a72ea18ce
-- Scenarios: 3100 with a result, 0 without a result, 0 not passed, 0 refused as another build
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/stormbringer-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
+- Scenarios: 3350 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2197 |
-| tolerated | 7 |
+| ok | 2205 |
+| tolerated | 8 |
 | alert | 49 |
 | unreadable | 13 |
 | unmodelled | 246 |
-| ambiguous_tooltip | 22 |
-| insufficient_trials | 4 |
-| unmeasured | 13 |
+| ambiguous_tooltip | 21 |
+| insufficient_trials | 2 |
+| unmeasured | 15 |
 | measured | 166 |
 | closed | 6 |
 | not_measured | 16 |
@@ -27,8 +27,8 @@ Applied to a hit model only when the run measures the aura on the character; val
 
 | aura | effect | aura type | EffectBasePoints | EffectRealPointsPerLevel | value at level 60 | measured present |
 |---|---|---|---|---|---|---|
-| 887004 | 0 | 341 | 7 | 0.48 | +36% | 3100 of 3100 runs |
-| 887004 | 2 | 108 | 9 | 0 | +10% | 3100 of 3100 runs |
+| 887004 | 0 | 341 | 7 | 0.48 | +36% | 3350 of 3350 runs |
+| 887004 | 2 | 108 | 9 | 0 | +10% | 3350 of 3350 runs |
 
 ## Probe auras
 
@@ -36,10 +36,10 @@ Measured and reported, never used to explain a deviation.
 
 | aura | measured present |
 |---|---|
-| 887034 | 0 of 3100 runs |
-| 887035 | 0 of 3100 runs |
-| 887036 | 0 of 3100 runs |
-| 887104 | 3100 of 3100 runs |
+| 887034 | 0 of 3350 runs |
+| 887035 | 0 of 3350 runs |
+| 887036 | 0 of 3350 runs |
+| 887104 | 3350 of 3350 runs |
 
 ## Verdicts by spell
 
@@ -55,7 +55,7 @@ Measured and reported, never used to explain a deviation.
 | 300597 | Improved Forked Lightning 300597 (Forked Lightning strikes one more enemy: 5 of 6 dummies) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300606 | Tome of Lightning 300606 (interrupt lockout -20%: probe at game_time [6900, 7200] ms, about 6600 to 6900 ms after the interrupt (above 6400): refused (67) in the control phase, accepted (0) with the passive) | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 300609 | Lightning Rod (Volt spread chance at Static 100) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 300610 | Thundershocker 300610 (control: an enemy not rooted takes the same damage with the passive) | 6 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 300610 | Thundershocker 300610 (control: an enemy not rooted takes the same damage with the passive) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300611 | Stormcaller 300611 (Eye of the Storm cooldown -15%) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300612 | Storm Chaser (two stacks of 300915 let Call Lightning land before its 2000 ms cast ends) | 5 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300615 | Stormcaller 300615 (Eye of the Storm cooldown -30%) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -63,7 +63,7 @@ Measured and reported, never used to explain a deviation.
 | 300618 | Arcane Lightning (Spirit +5%) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300619 | Hydromatic 300619 (Electrocute +10 percent per Conductive stack, 5 stacks) | 6 | 0 | 0 | 0 | 1 | 2 | 0 | 0 | 1 | 0 | 0 |
 | 300827 | Cyclone's Recharge (cut_gale: the cast cuts the Kiss of the Clouds cooldown) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 300834 | Wrath of Al'Akir (a Static depletion extends the Unshackle form: reverted by 21 s) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 300834 | Wrath of Al'Akir (a Static depletion extends the Unshackle form: reverted by 21 s) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 0 | 0 | 0 |
 | 300839 | Hurricanes (a Shock after Unshackle, 15% more damage) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300961 | Conductor In Charge 300961 (all damage +3 percent on a Nature Shock hit) | 7 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 301219 | Thunder Grip | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -81,10 +81,10 @@ Measured and reported, never used to explain a deviation.
 | 500923 | Gale Guard (a knockback gust on each of 3 attacks) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500928 | Volt | 30 | 0 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 500932 | Gust of Wind (Arcane lockout over 5300 ms after the cast) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 501395 | Call Lightning (Nature spell power term) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 501395 | Call Lightning (damage at +20000 spell power) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501409 | Volt (six ticks at +20000 spell power) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501420 | Conjure Storm (initial hit plus six ticks at spell power 0) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 501428 | Electrocute (Nature spell power term) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 501428 | Electrocute (damage at +20000 spell power) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501446 | Kiss of the Clouds (a 600 damage hit is wholly absorbed by the 616 shield) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501455 | Tempest Calling (the echo tick lands 1 sec after the Aeroblast hit) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501475 | Invigorating Surge (heal +0.245 spell power at 10000 spell power) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -100,7 +100,7 @@ Measured and reported, never used to explain a deviation.
 | 524954 | Static Electricity (the dissipating elemental cuts the Drown cooldown by exactly 2000 ms) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 526362 | Whirlpool (the knock-back goes up: next to no horizontal speed) | 13 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 531512 | Aether Current (the server sends the hover state: levitate) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 532751 | Stormfury (zap control, edge form around the caster, radius 30 yd) | 17 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 532751 | Stormfury (zap control, edge form around the caster, radius 30 yd) | 18 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560020 | Tempest Sovereign (Call Lightning becomes Torrential Wrath) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560023 | Prodigy of Lei Shen (the same forced-crit Stormflow ticks land without crit before the talent) | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 560030 | Lightning Cage 560030 (control: the same Shock at 40 yards from outside the cage does not land) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -108,13 +108,13 @@ Measured and reported, never used to explain a deviation.
 | 560568 | Electrifying Aura group stack cap with N'zoth's Cunning 300888 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 561228 | Blessing of Lei Shen (Stormflow heals the caster for the damage dealt) | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 562227 | Cloud Watcher (damage dealt to Elementals) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 567520 | Arm of Thorim landed hit Static 1 then 50 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 567520 | Arm of Thorim landed hit Static 1 then 50 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 567533 | Storm Warning (Storm Alert completes 500 ms sooner) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 567542 | Heavy Winds (Stabilizing Pressure reduces pushback by 50%: +15 points) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 567555 | Stormflow | 19 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570057 | Fast as Lightning 570057 (Electrocute damage +20 percent while Electrocutioner is active) | 4 | 0 | 0 | 0 | 1 | 2 | 0 | 0 | 1 | 0 | 0 |
 | 570128 | Flow (Invigoration stacks 5 additional times: cap 15) | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| 570141 | Gale (Nature spell power term) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 570141 | Gale (damage at +20000 spell power) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570166 | Tempest Calling (an Updraft tick at +20000 spell power) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570173 | Thorim's Gift 570173 (the patch deals 15% of the Arm of Thorim hit each second: after the whole 3000 ms patch (3 ticks): 0.45) | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 570191 | High Voltage 570191 (the Arm of Thorim stun is gone 3800 ms after the cast start) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -135,7 +135,7 @@ Measured and reported, never used to explain a deviation.
 | 578311 | Call of the Storm | 20 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 578315 | Call of the Storm (does not stack with Call of the Wind: the caster's own Wind is replaced) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 578316 | Greater Call of the Storm (Intellect +31 on the caster) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 582304 | Forked Lightning (spell power term) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 582304 | Forked Lightning (damage at +20000 spell power) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 632621 | Electric Ingenuity (Enchanting skill +15) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 654545 | Call of the Maelstrom (a banished elemental player is immune to Physical damage) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 680282 | Whirlwind Aegis | 36 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -144,7 +144,7 @@ Measured and reported, never used to explain a deviation.
 | 680334 | Tempest Aegis (lasts 30 min: held at 29 min 50 s, gone at 30 min 10 s) | 11 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 680594 | Whirlwind Aegis (lasts 30 min) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 680918 | Invigoration (10 stacks raise the pet's strike by 3% each) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 681110 | Storm Ascendance (Magic damage dealt +20%, the transform recast before every trial) | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 681110 | Storm Ascendance (Magic damage dealt +20%, the transform recast before every trial) | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704149 | Electrical Charge 704149 (three natural charges raise spell haste by 3 percent) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704201 | Raging Zephyr (no pull after the zephyr ended, with an enemy in its area) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704209 | Comforting Winds (the Air Elemental's damage hastes you by 10% at the cap of 5 stacks) | 14 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -226,17 +226,17 @@ Measured and reported, never used to explain a deviation.
 | 707801 | Quickdraft rank 2 (Updraft still holds 25 s after the cast) | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | 707859 | Jolt 707859 (Rank 2: Electrocute critical chance +30 points) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707905 | Storm Alert (a big hit breaks the fear) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 712431 | Aurat Scripts (Invigoration gives 5% a stack (3% + 2%): 10 stacks) | 9 | 0 | 0 | 1 | 0 | 2 | 0 | 0 | 6 | 0 | 0 |
+| 712431 | Aurat Scripts (Invigoration gives 5% a stack (3% + 2%): 10 stacks) | 10 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 6 | 0 | 0 |
 | 800014 | Raging Storm (spell haste +3% per stack, 10 stacks) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800098 | Thunder Ward (cannot generate Static while active) | 14 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800099 | Ride the Lightning 800099 (the blink strike at +20000 spell power) | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 800227 | Conjure Storm | 14 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 |
-| 800699 | Power Surge (Storm Ascendance raises Shock hits a further 10 points) | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 800699 | Power Surge (Storm Ascendance raises Shock hits a further 10 points) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801802 | Summon: Thunder Orb (the orb 50074 stands 16 sec with an enemy in its area) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801838 | Cloudburst (knocks away all nearby enemies) | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801841 | Lord of Lightning 707618 (Electrocute strikes 3 additional enemies: 1 of 5 dummies without, 4 with) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801844 | Electrocute | 36 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
-| 801847 | Arm of Thorim | 34 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| 801847 | Arm of Thorim | 33 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 801851 | Forked Lightning | 14 | 1 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801855 | Flow of Wrath 801855 (Electrocute critical strike chance +15 points against an enemy with Drown) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 801859 | Stormcloud (Geyser hit amount at 20000 spell power) | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -282,7 +282,7 @@ Measured and reported, never used to explain a deviation.
 | 807111 | Brine range with Lightning Cage 560030 (+35 yd) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807196 | Torrential Rage 807196 (Stormflow damage +15 percent) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807233 | Predictable Weather (a Storm Alert 31 s after the first is instant again) | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 807259 | Discharge (Nature spell power term) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 807259 | Discharge (damage at +20000 spell power) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807314 | Critical Circuit 807314 (a critical Call Lightning refunds 10 Static) | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807462 | Aether Mastery 807462 (30% of mana regeneration continues while casting) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 807585 | Eye of the Storm (end hit at +20000 spell power) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -299,7 +299,7 @@ Verdicts of the passive effects by measurement family.
 
 | family | ok | tolerated | alert | unreadable | unmodelled | ambiguous_tooltip | insufficient_trials | unmeasured | measured | closed | not_measured |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 189 | 0 | 18 | 0 | 24 | 20 | 0 | 1 | 116 | 0 | 0 |
+| P1 | 190 | 0 | 18 | 0 | 24 | 19 | 0 | 1 | 116 | 0 | 0 |
 | P2 | 17 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 24 | 0 | 0 |
 | P3 | 7 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P4 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

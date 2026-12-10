@@ -1,22 +1,22 @@
 # Class conformance: Venomancer (class 29)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/venomancer-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/venomancer-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 4140 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2274 |
-| tolerated | 0 |
-| alert | 70 |
+| ok | 2270 |
+| tolerated | 1 |
+| alert | 71 |
 | unreadable | 176 |
 | unmodelled | 599 |
 | ambiguous_tooltip | 41 |
 | insufficient_trials | 5 |
-| unmeasured | 12 |
+| unmeasured | 14 |
 | measured | 132 |
 | closed | 6 |
 | not_measured | 106 |
@@ -152,7 +152,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 681048 | Spirit of the Jungle | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | 681052 | Versatile and Deadly rank 1 (Beetle Form damage taken -3% more) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681054 | Fungal Allies (Fungal Assailant summons 3 Fungarians instead of 1) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 681056 | Mycelial Ring (cast in Vizier Form: a ring tick deals 25 to the dummy) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 681056 | Mycelial Ring (cast in Vizier Form: a ring tick deals 25 to the dummy) | 4 | 0 | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 |
 | 681057 | Limb Decayer (control: Shadra's Prayer keeps its cost) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681059 | Venom Fanatic (Serpent's Fang strikes 2 additional nearby enemies) | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681315 | The Antidote (Rejuvenating Venom ticks every 1400 ms instead of 2000) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -250,7 +250,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 800870 | Shadra's Prayer | 17 | 0 | 0 | 10 | 21 | 0 | 0 | 0 | 3 | 0 | 10 |
 | 800871 | Facemelter | 16 | 0 | 0 | 0 | 41 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800878 | Ambush Predator (each 1 sec tick under Skulk cuts the Burrow cooldown by 1000 ms) | 8 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 800880 | Venom Fang | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| 800880 | Venom Fang | 17 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
 | 800882 | Nerubian Sting | 28 | 0 | 0 | 0 | 9 | 0 | 0 | 0 | 4 | 0 | 0 |
 | 800887 | Spindlebind | 15 | 0 | 7 | 0 | 0 | 0 | 1 | 0 | 6 | 0 | 0 |
 | 800892 | Harden (each removed stack heals 1% of maximum health: 15 stacks, 15%) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

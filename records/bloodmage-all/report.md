@@ -1,17 +1,17 @@
 # Class conformance: Bloodmage (class 20)
 
-- Manifest: `.cache/conformance/bloodmage-final/manifest.json`
-- Results: `.cache/verify-all/20261209-135551`
-- Build judged: commit 1d9b7d622361+, worldserver sha256 86f859fcaadaabe6f3ddb0fad731144a15f6a3d4919188b70bb953834a2167d5
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/bloodmage-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2022 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2222 |
+| ok | 2223 |
 | tolerated | 0 |
-| alert | 68 |
+| alert | 67 |
 | unreadable | 257 |
 | unmodelled | 376 |
 | ambiguous_tooltip | 97 |
@@ -234,7 +234,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 707626 | Coated In Blood (Blood Pact dodge effectiveness +50%: +50% -> +75%) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707864 | Gift of Lana'thel 707864 (spell hit rating at elevated Spirit 423) | 16 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707865 | Atherann's Wickedness 707865 (spell hit chance +6%) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 707866 | Blood Lord R2 (control: Bloodsore 805592 consumed by Bloodmoon Blast without Blood Lord) | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| 707866 | Blood Lord R2 (control: Bloodsore 805592 consumed by Bloodmoon Blast without Blood Lord) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 707900 | Blood Tap (with Dark Pact 1200 max Rage: regenerates 50% = 600 internal Rage) | 4 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800154 | Grim Omen (Howl triggers Call of the Darkwing summoning 1 to 2 Shadow Bats) | 5 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800156 | Bloodfang Bite | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |

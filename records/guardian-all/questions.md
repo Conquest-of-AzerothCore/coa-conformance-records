@@ -104,12 +104,12 @@ Readings:
 - Harrowing Taste 572820: expects 1100 (change +100), test server 1100: matches the test server
 - Harrowing Melody 572821: expects 100 (change +100), test server 0: does not match the test server
 - Harrowing Taste 572820: expects 100 (change +100), test server 100: matches the test server
-- Harrowing Melody 572821: expects 512 (change +100), test server 415: does not match the test server
+- Harrowing Melody 572821: expects 508 (change +100), test server 427: does not match the test server
 - Harrowing Taste 572820: expects 150 (change +100), test server 150: matches the test server
 
 To settle: Legion Commander names Harrowing Melody 572821, but its modifier changed spell_modifier of Harrowing Taste 572820 by +2 and of Harrowing Melody 572821 by +0 here. A reference log with Legion Commander learned, showing whether Harrowing Melody 572821 changes as the tooltip says, would settle it.
 To settle: Legion Commander names Harrowing Melody 572821, but its modifier changed spell_modifier of Harrowing Taste 572820 by +100 and of Harrowing Melody 572821 by +0 here. A reference log with Legion Commander learned, showing whether Harrowing Melody 572821 changes as the tooltip says, would settle it.
 To settle: Legion Commander names Harrowing Melody 572821, but its modifier changed spell_effect_value of Harrowing Taste 572820 by +100 and of Harrowing Melody 572821 by +0 here. A reference log with Legion Commander learned, showing whether Harrowing Melody 572821 changes as the tooltip says, would settle it.
-To settle: Legion Commander names Harrowing Melody 572821, but its modifier changed spell_effect_value of Harrowing Taste 572820 by +100 and of Harrowing Melody 572821 by +3 here. A reference log with Legion Commander learned, showing whether Harrowing Melody 572821 changes as the tooltip says, would settle it.
+To settle: Legion Commander names Harrowing Melody 572821, but its modifier changed spell_effect_value of Harrowing Taste 572820 by +100 and of Harrowing Melody 572821 by +19 here. A reference log with Legion Commander learned, showing whether Harrowing Melody 572821 changes as the tooltip says, would settle it.
 
 Checks: `704535 e0 spell_modifier 572821`, `704535 e1 spell_modifier 572821`, `704535 e1 spell_effect_value 572821`, `704535 e2 spell_modifier 572821`, `704535 e2 spell_effect_value 572821`

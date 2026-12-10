@@ -3,20 +3,20 @@
   "class_id": 19,
   "class_name": "Templar",
   "level": 60,
-  "manifest": "/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/templar-stack/manifest.json",
-  "results": "/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all",
-  "spell_dbc_sha256": "4e4ed9ba1c2e10089b543182da6836b2298fdeafd61f8602dc25f79fe5facfa7",
-  "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
-  "server_commit": "12b87936af97",
+  "manifest": "/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/templar-stack/manifest.json",
+  "results": "/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all",
+  "spell_dbc_sha256": "e264f6855ee33141ba471904545924720df2636d2fe84830428509b151d7ba39",
+  "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
+  "server_commit": "e2142ac04562",
   "verdicts": [
     {
       "label": "stack c0_base dps",
       "status": "measured",
-      "measured": 199.44166666666666,
+      "measured": 205.64499999999998,
       "expected": null,
-      "low": 182.84180548696102,
-      "high": 216.0415278463723,
-      "explanation": "5 of 5 passes: 202.117, 196.992, 200.367, 209.942, 187.792; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 195.96577486495437,
+      "high": 215.3242251350456,
+      "explanation": "5 of 5 passes: 200.025, 201.675, 210.9, 206.392, 209.233; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c0-base-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -27,32 +27,32 @@
         "passes": 5,
         "talents": [],
         "per_pass": [
-          202.11666666666667,
-          196.99166666666667,
-          200.36666666666667,
-          209.94166666666666,
-          187.79166666666666
+          200.025,
+          201.675,
+          210.9,
+          206.39166666666668,
+          209.23333333333332
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
     {
       "label": "stack c0_base source 807268",
       "status": "measured",
-      "measured": 108.64833333333334,
+      "measured": 108.63499999999999,
       "expected": null,
-      "low": 108.52495943507681,
-      "high": 108.77170723158987,
-      "explanation": "5 of 5 passes: 108.625, 108.667, 108.675, 108.558, 108.717; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 108.51525910596209,
+      "high": 108.7547408940379,
+      "explanation": "5 of 5 passes: 108.642, 108.658, 108.542, 108.633, 108.7; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c0-base-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -64,21 +64,21 @@
         "source": 807268,
         "talents": [],
         "per_pass": [
-          108.625,
-          108.66666666666667,
-          108.675,
-          108.55833333333334,
-          108.71666666666667
+          108.64166666666667,
+          108.65833333333333,
+          108.54166666666667,
+          108.63333333333334,
+          108.7
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
@@ -108,25 +108,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
     {
       "label": "stack c0_base source 801832",
       "status": "measured",
-      "measured": 71.86,
+      "measured": 78.00666666666666,
       "expected": null,
-      "low": 55.09712487960478,
-      "high": 88.62287512039522,
-      "explanation": "5 of 5 passes: 74.525, 69.3417, 72.7583, 82.525, 60.15; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 34, 31, 34, 38, 28",
+      "low": 68.1707336598419,
+      "high": 87.84259967349142,
+      "explanation": "5 of 5 passes: 72.35, 74.0083, 83.5333, 78.6167, 81.525; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 33, 33, 39, 34, 37",
       "scenario": "conformance-templar-stack-c0-base-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -138,21 +138,21 @@
         "source": 801832,
         "talents": [],
         "per_pass": [
-          74.525,
-          69.34166666666667,
-          72.75833333333334,
-          82.525,
-          60.15
+          72.35,
+          74.00833333333334,
+          83.53333333333333,
+          78.61666666666666,
+          81.525
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
@@ -182,25 +182,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
     {
       "label": "stack c0_base source 0",
       "status": "measured",
-      "measured": 18.933333333333334,
+      "measured": 19.003333333333334,
       "expected": null,
-      "low": 18.834021632593448,
-      "high": 19.03264503407322,
-      "explanation": "5 of 5 passes: 18.9667, 18.9833, 18.9333, 18.8583, 18.925; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.76882058745951,
+      "high": 19.23784607920716,
+      "explanation": "5 of 5 passes: 19.0333, 19.0083, 18.825, 19.1417, 19.0083; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c0-base-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -212,32 +212,32 @@
         "source": 0,
         "talents": [],
         "per_pass": [
-          18.966666666666665,
-          18.983333333333334,
-          18.933333333333334,
-          18.858333333333334,
-          18.925
+          19.033333333333335,
+          19.008333333333333,
+          18.825,
+          19.141666666666666,
+          19.008333333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "33df8b98efd1",
-        "3f3df1b06fea",
-        "7503f388235f",
-        "be9a4514d00f",
-        "bfa1c1a0c7cc"
+        "722e9ba849d3",
+        "796a9cf3776a",
+        "950176ac6efa",
+        "abd9fd85b6e5",
+        "d1b2bc315469"
       ],
       "selected": true
     },
     {
       "label": "stack c1_paladin_training dps",
       "status": "measured",
-      "measured": 225.16500000000002,
+      "measured": 223.80166666666668,
       "expected": null,
-      "low": 212.2170296534853,
-      "high": 238.11297034651474,
-      "explanation": "5 of 5 passes: 235.55, 220.917, 219.9, 226.175, 223.283; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 210.4467853248489,
+      "high": 237.15654800848446,
+      "explanation": "5 of 5 passes: 218.492, 223.558, 216.358, 230.583, 230.017; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c1-paladin-training-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -250,32 +250,32 @@
           520009
         ],
         "per_pass": [
-          235.55,
-          220.91666666666666,
-          219.9,
-          226.175,
-          223.28333333333333
+          218.49166666666667,
+          223.55833333333334,
+          216.35833333333332,
+          230.58333333333334,
+          230.01666666666668
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
     {
       "label": "stack c1_paladin_training source 807268",
       "status": "measured",
-      "measured": 130.39666666666668,
+      "measured": 130.38666666666668,
       "expected": null,
-      "low": 130.20964744889952,
-      "high": 130.58368588443383,
-      "explanation": "5 of 5 passes: 130.367, 130.283, 130.533, 130.417, 130.383; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 129.99359211383762,
+      "high": 130.77974121949575,
+      "explanation": "5 of 5 passes: 130.483, 130.517, 130.05, 130.45, 130.433; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c1-paladin-training-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -289,21 +289,21 @@
           520009
         ],
         "per_pass": [
-          130.36666666666667,
-          130.28333333333333,
-          130.53333333333333,
-          130.41666666666666,
-          130.38333333333333
+          130.48333333333332,
+          130.51666666666668,
+          130.05,
+          130.45,
+          130.43333333333334
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
@@ -335,25 +335,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
     {
       "label": "stack c1_paladin_training source 801832",
       "status": "measured",
-      "measured": 75.81333333333333,
+      "measured": 74.42333333333333,
       "expected": null,
-      "low": 62.77005341249746,
-      "high": 88.8566132541692,
-      "explanation": "5 of 5 passes: 86.3, 71.6333, 70.4583, 76.7417, 73.9333; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 40, 34, 33, 35, 33",
+      "low": 61.4049412961717,
+      "high": 87.44172537049496,
+      "explanation": "5 of 5 passes: 69.0167, 74.0417, 67.4417, 81.1583, 80.4583; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 32, 35, 31, 38, 37",
       "scenario": "conformance-templar-stack-c1-paladin-training-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -367,21 +367,21 @@
           520009
         ],
         "per_pass": [
-          86.3,
-          71.63333333333334,
-          70.45833333333333,
-          76.74166666666666,
-          73.93333333333334
+          69.01666666666667,
+          74.04166666666667,
+          67.44166666666666,
+          81.15833333333333,
+          80.45833333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
@@ -413,25 +413,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
     {
       "label": "stack c1_paladin_training source 0",
       "status": "measured",
-      "measured": 18.955000000000002,
+      "measured": 18.991666666666667,
       "expected": null,
-      "low": 18.836370700983306,
-      "high": 19.073629299016698,
-      "explanation": "5 of 5 passes: 18.8833, 19, 18.9083, 19.0167, 18.9667; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.80253417032175,
+      "high": 19.180799163011585,
+      "explanation": "5 of 5 passes: 18.9917, 19, 18.8667, 18.975, 19.125; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c1-paladin-training-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -445,32 +445,32 @@
           520009
         ],
         "per_pass": [
-          18.883333333333333,
+          18.991666666666667,
           19.0,
-          18.908333333333335,
-          19.016666666666666,
-          18.966666666666665
+          18.866666666666667,
+          18.975,
+          19.125
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
     {
       "label": "stack c1_paladin_training talent_delta 520009 807268",
       "status": "ambiguous_tooltip",
-      "measured": 20.017180812713796,
+      "measured": 20.022706003283176,
       "expected": 20.0,
-      "low": 19.85469852752349,
-      "high": 20.179663097904104,
-      "explanation": "the composition readings disagree; multiplies (the bonus scales the per-hit damage of the previous configuration, known modifiers and earlier bonuses included): expected 20%: ok; adds (the bonus adds to the other percents of the hit, known aura 887007 effect 0 aura 341 -20%: 100 x 20 / (100 -20)): expected 25%: alert; per-hit means of 807268 in 5 and 5 passes: 651.833, 651.417, 652.667, 652.083, 651.917 against 543.125, 543.333, 543.375, 542.792, 543.583; 99% Welch interval of the ratio of the means, half-width 0.14% of the expected ratio; ratio: 520009 multiplies the non-critical, unblocked hits of 807268 by 1 + $s1/100 against the previous configuration; tooltip \"Increases the damage ... of Argent Blade by $s1%\"; Spell.dbc 520009 effect 0: aura 108, misc 0, class mask [8, 0, 32] matching the SpellFamilyFlags [0, 0, 32] of 807268, aura 108 SPELL_AURA_ADD_PCT_MODIFIER with misc 0 SPELLMOD_DAMAGE, a percent of the damage of the spell; failed casts 807268: 960 x SPELL_FAILED_NOT_READY (67); bonus +20.02% (99% interval +19.85% to +20.18%, 5 trials per arm) against the stated +20%, which passes inside +-2 points (the larger of 5% of it and 2 points); excludes a bonus below +17.84% or above +22.16%",
+      "low": 19.68704332824299,
+      "high": 20.358368678323362,
+      "explanation": "the composition readings disagree; multiplies (the bonus scales the per-hit damage of the previous configuration, known modifiers and earlier bonuses included): expected 20%: ok; adds (the bonus adds to the other percents of the hit, known aura 887007 effect 0 aura 341 -20%: 100 x 20 / (100 -20)): expected 25%: alert; per-hit means of 807268 in 5 and 5 passes: 652.417, 652.583, 650.25, 652.25, 652.167 against 543.208, 543.292, 542.708, 543.167, 543.5; 99% Welch interval of the ratio of the means, half-width 0.28% of the expected ratio; ratio: 520009 multiplies the non-critical, unblocked hits of 807268 by 1 + $s1/100 against the previous configuration; tooltip \"Increases the damage ... of Argent Blade by $s1%\"; Spell.dbc 520009 effect 0: aura 108, misc 0, class mask [8, 0, 32] matching the SpellFamilyFlags [0, 0, 32] of 807268, aura 108 SPELL_AURA_ADD_PCT_MODIFIER with misc 0 SPELLMOD_DAMAGE, a percent of the damage of the spell; failed casts 807268: 960 x SPELL_FAILED_NOT_READY (67); bonus +20.02% (99% interval +19.69% to +20.36%, 5 trials per arm) against the stated +20%, which passes inside +-2 points (the larger of 5% of it and 2 points); excludes a bonus below +17.66% or above +22.34%",
       "scenario": "conformance-templar-stack-c1-paladin-training-pass-1",
       "spell_id": 520009,
       "rank_id": 520009,
@@ -482,18 +482,18 @@
         "passes": 5,
         "source": 807268,
         "excluded": [
-          17.837517714809692,
-          22.162482285190308
+          17.664337324959813,
+          22.335662675040187
         ],
         "bonus": {
-          "measured": 20.017180812713796,
-          "half": 0.1624822851903076,
+          "measured": 20.022706003283176,
+          "half": 0.33566267504018654,
           "expected": 20.0,
           "band": 2.0,
           "power_limit": 1.0,
           "trials": 5,
-          "excluded_below": 17.837517714809692,
-          "excluded_above": 22.162482285190308
+          "excluded_below": 17.664337324959813,
+          "excluded_above": 22.335662675040187
         },
         "question": {
           "kind": "readings",
@@ -505,7 +505,7 @@
               "expects": "the Argent Blade hit +20%",
               "measured_text": "+20.02%",
               "expected": 20.0,
-              "measured": 20.017180812713796,
+              "measured": 20.022706003283176,
               "status": "ok",
               "unit": "%"
             },
@@ -515,35 +515,35 @@
               "expects": "the Argent Blade hit +25%",
               "measured_text": "+20.02%",
               "expected": 25.0,
-              "measured": 20.017180812713796,
+              "measured": 20.022706003283176,
               "status": "alert",
               "unit": "%"
             }
           ],
-          "measured": 20.017180812713796,
+          "measured": 20.022706003283176,
           "conditions": "Our test: the level 60 test character, with Argent Blade 807268, Scourgebane 92111 learned, ran the same rotation on a target dummy 5 times, then 5 times with Paladin Training also learned, and compared the average non-critical, unblocked Argent Blade hit. Other percent modifiers of that hit on the test character: CoA Aura - Templar Class 887007 (-20% damage).",
           "observations": "About 2 non-critical, unblocked Argent Blade hits each way: at that count the 99% ranges of the readings no longer overlap (with a weapon of 6.5625 to 10.9375 damage, like our test weapon; a weapon with a wider damage range needs more hits)."
         }
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f5455fe3c70",
-        "37b64b55f251",
-        "55f7654cd000",
-        "601fe4533df1",
-        "680f6b48819e"
+        "102c42900d5e",
+        "1c7f925a3135",
+        "36b8c65c1176",
+        "8ea880e49da1",
+        "d70b6960282e"
       ],
       "selected": true
     },
     {
       "label": "stack c2_divine_strikes dps",
       "status": "measured",
-      "measured": 271.78000000000003,
+      "measured": 279.99333333333334,
       "expected": null,
-      "low": 258.6403776251438,
-      "high": 284.91962237485626,
-      "explanation": "5 of 5 passes: 276, 266.692, 265.15, 270.675, 280.383; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 259.78684542153627,
+      "high": 300.1998212451304,
+      "explanation": "5 of 5 passes: 272.667, 278.167, 289.808, 268.9, 290.425; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c2-divine-strikes-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -556,32 +556,32 @@
           705255
         ],
         "per_pass": [
-          276.0,
-          266.69166666666666,
-          265.15,
-          270.675,
-          280.3833333333333
+          272.6666666666667,
+          278.1666666666667,
+          289.80833333333334,
+          268.9,
+          290.425
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
     {
       "label": "stack c2_divine_strikes source 807268",
       "status": "measured",
-      "measured": 183.01333333333335,
+      "measured": 185.03,
       "expected": null,
-      "low": 179.26751001202712,
-      "high": 186.75915665463958,
-      "explanation": "5 of 5 passes: 182.617, 182.183, 180.783, 183.892, 185.592; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 179.7209974613035,
+      "high": 190.3390025386965,
+      "explanation": "5 of 5 passes: 184.908, 185.533, 184.625, 181.425, 188.658; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 24, 24, 24, 24, 24; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c2-divine-strikes-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -595,21 +595,21 @@
           705255
         ],
         "per_pass": [
-          182.61666666666667,
-          182.18333333333334,
-          180.78333333333333,
-          183.89166666666668,
-          185.59166666666667
+          184.90833333333333,
+          185.53333333333333,
+          184.625,
+          181.425,
+          188.65833333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
@@ -641,25 +641,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
     {
       "label": "stack c2_divine_strikes source 801832",
       "status": "measured",
-      "measured": 69.74666666666667,
+      "measured": 75.94000000000001,
       "expected": null,
-      "low": 59.57307686303923,
-      "high": 79.9202564702941,
-      "explanation": "5 of 5 passes: 74.275, 65.5333, 65.45, 67.675, 75.8; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 34, 30, 31, 32, 35",
+      "low": 59.23389797227947,
+      "high": 92.64610202772056,
+      "explanation": "5 of 5 passes: 68.6667, 73.5, 86.2167, 68.6333, 82.6833; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 32, 33, 39, 31, 36",
       "scenario": "conformance-templar-stack-c2-divine-strikes-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -673,21 +673,21 @@
           705255
         ],
         "per_pass": [
-          74.275,
-          65.53333333333333,
-          65.45,
-          67.675,
-          75.8
+          68.66666666666667,
+          73.5,
+          86.21666666666667,
+          68.63333333333334,
+          82.68333333333334
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
@@ -719,25 +719,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
     {
       "label": "stack c2_divine_strikes source 0",
       "status": "measured",
-      "measured": 19.020000000000003,
+      "measured": 19.023333333333333,
       "expected": null,
-      "low": 18.844345752002685,
-      "high": 19.19565424799732,
-      "explanation": "5 of 5 passes: 19.1083, 18.975, 18.9167, 19.1083, 18.9917; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.778441935398437,
+      "high": 19.26822473126823,
+      "explanation": "5 of 5 passes: 19.0917, 19.1333, 18.9667, 18.8417, 19.0833; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c2-divine-strikes-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -751,21 +751,21 @@
           705255
         ],
         "per_pass": [
-          19.108333333333334,
-          18.975,
-          18.916666666666668,
-          19.108333333333334,
-          18.991666666666667
+          19.091666666666665,
+          19.133333333333333,
+          18.966666666666665,
+          18.841666666666665,
+          19.083333333333332
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
@@ -788,25 +788,25 @@
         "passes": 5,
         "source": 807268
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "023be6b03cb5",
-        "168c13f3378c",
-        "868e285ae232",
-        "adee5e4642f0",
-        "bad7e95981aa"
+        "08cfa4bd2de8",
+        "20f9f729ffcf",
+        "298f3e54ed9e",
+        "8bf1594f98d6",
+        "9a3b0b19cb78"
       ],
       "selected": true
     },
     {
       "label": "stack c3_lights_echo dps",
       "status": "measured",
-      "measured": 332.3466666666667,
+      "measured": 334.82166666666666,
       "expected": null,
-      "low": 289.49399954762185,
-      "high": 375.19933378571153,
-      "explanation": "5 of 5 passes: 329.592, 327.108, 317.708, 368.433, 318.892; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 307.1831272233912,
+      "high": 362.46020610994213,
+      "explanation": "5 of 5 passes: 321.342, 353.108, 333.992, 322.933, 342.733; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c3-lights-echo-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -820,32 +820,32 @@
           520883
         ],
         "per_pass": [
-          329.59166666666664,
-          327.10833333333335,
-          317.7083333333333,
-          368.43333333333334,
-          318.89166666666665
+          321.34166666666664,
+          353.10833333333335,
+          333.9916666666667,
+          322.93333333333334,
+          342.73333333333335
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
     {
       "label": "stack c3_lights_echo source 807268",
       "status": "measured",
-      "measured": 226.92333333333332,
+      "measured": 225.07166666666666,
       "expected": null,
-      "low": 189.87058169449529,
-      "high": 263.97608497217135,
-      "explanation": "5 of 5 passes: 226.55, 218.983, 215.833, 258.083, 215.167; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 29, 28, 28, 33, 28; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
+      "low": 212.90799301876254,
+      "high": 237.23534031457078,
+      "explanation": "5 of 5 passes: 215.892, 231.483, 227.475, 223.208, 227.3; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 28, 30, 29, 29, 29; failed casts 807268: 480 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c3-lights-echo-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -860,21 +860,21 @@
           520883
         ],
         "per_pass": [
-          226.55,
-          218.98333333333332,
-          215.83333333333334,
-          258.0833333333333,
-          215.16666666666666
+          215.89166666666668,
+          231.48333333333332,
+          227.475,
+          223.20833333333334,
+          227.3
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
@@ -907,25 +907,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
     {
       "label": "stack c3_lights_echo source 801832",
       "status": "measured",
-      "measured": 86.47999999999999,
+      "measured": 90.72833333333332,
       "expected": null,
-      "low": 79.14142163677714,
-      "high": 93.81857836322284,
-      "explanation": "5 of 5 passes: 84.225, 89.1833, 82.9417, 91.275, 84.775; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 39, 42, 39, 43, 39",
+      "low": 72.9560458865964,
+      "high": 108.50062078007025,
+      "explanation": "5 of 5 passes: 86.4583, 102.467, 87.45, 80.8083, 96.4583; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 40, 47, 41, 37, 43",
       "scenario": "conformance-templar-stack-c3-lights-echo-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -940,21 +940,21 @@
           520883
         ],
         "per_pass": [
-          84.225,
-          89.18333333333334,
-          82.94166666666666,
-          91.275,
-          84.775
+          86.45833333333333,
+          102.46666666666667,
+          87.45,
+          80.80833333333334,
+          96.45833333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
@@ -987,25 +987,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
     {
       "label": "stack c3_lights_echo source 0",
       "status": "measured",
-      "measured": 18.943333333333335,
+      "measured": 19.02166666666667,
       "expected": null,
-      "low": 18.754824523753015,
-      "high": 19.131842142913655,
-      "explanation": "5 of 5 passes: 18.8167, 18.9417, 18.9333, 19.075, 18.95; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.8295993135742,
+      "high": 19.213734019759137,
+      "explanation": "5 of 5 passes: 18.9917, 19.1583, 19.0667, 18.9167, 18.975; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c3-lights-echo-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1020,32 +1020,32 @@
           520883
         ],
         "per_pass": [
-          18.816666666666666,
-          18.941666666666666,
-          18.933333333333334,
-          19.075,
-          18.95
+          18.991666666666667,
+          19.158333333333335,
+          19.066666666666666,
+          18.916666666666668,
+          18.975
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2f55f405e048",
-        "be04c875bbd4",
-        "bff20d993605",
-        "c5138999c4c4",
-        "ef3df5e95efa"
+        "0094bb4a1770",
+        "3567818487ec",
+        "5b10bee5da78",
+        "6ba7f7c2e14a",
+        "9da54f6647b4"
       ],
       "selected": true
     },
     {
       "label": "stack c4_warrior_of_dawn dps",
       "status": "measured",
-      "measured": 469.1,
+      "measured": 493.14833333333337,
       "expected": null,
-      "low": 357.0491544768468,
-      "high": 581.1508455231532,
-      "explanation": "5 of 5 passes: 428.467, 530.475, 424.6, 435.342, 526.617; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 456 x SPELL_FAILED_NOT_READY (67)",
+      "low": 439.82157660008994,
+      "high": 546.4750900665767,
+      "explanation": "5 of 5 passes: 501.408, 478.408, 484.883, 533.842, 467.2; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 451 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c4-warrior-of-dawn-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1059,32 +1059,32 @@
           520608
         ],
         "per_pass": [
-          428.46666666666664,
-          530.475,
-          424.6,
-          435.34166666666664,
-          526.6166666666667
+          501.40833333333336,
+          478.40833333333336,
+          484.8833333333333,
+          533.8416666666667,
+          467.2
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
     {
       "label": "stack c4_warrior_of_dawn source 807268",
       "status": "measured",
-      "measured": 351.65166666666664,
+      "measured": 372.3883333333333,
       "expected": null,
-      "low": 258.9025978215199,
-      "high": 444.40073551181337,
-      "explanation": "5 of 5 passes: 318.875, 406.642, 313.392, 324.85, 394.5; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 34, 37, 33, 32, 40; failed casts 807268: 456 x SPELL_FAILED_NOT_READY (67)",
+      "low": 342.2507833308607,
+      "high": 402.52588333580593,
+      "explanation": "5 of 5 passes: 381.175, 366.092, 362.692, 393.6, 358.383; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 38, 35, 35, 41, 33; failed casts 807268: 451 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c4-warrior-of-dawn-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -1099,21 +1099,21 @@
           520608
         ],
         "per_pass": [
-          318.875,
-          406.64166666666665,
-          313.39166666666665,
-          324.85,
-          394.5
+          381.175,
+          366.09166666666664,
+          362.69166666666666,
+          393.6,
+          358.3833333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
@@ -1146,25 +1146,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
     {
       "label": "stack c4_warrior_of_dawn source 801832",
       "status": "measured",
-      "measured": 98.47666666666666,
+      "measured": 101.80166666666666,
       "expected": null,
-      "low": 77.69164636472472,
-      "high": 119.2616869686086,
-      "explanation": "5 of 5 passes: 90.5833, 104.783, 92.2917, 91.475, 113.25; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 43, 48, 42, 42, 52",
+      "low": 76.70383739458228,
+      "high": 126.89949593875104,
+      "explanation": "5 of 5 passes: 101.283, 93.3333, 103.275, 121.242, 89.875; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 47, 43, 47, 55, 41",
       "scenario": "conformance-templar-stack-c4-warrior-of-dawn-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -1179,21 +1179,21 @@
           520608
         ],
         "per_pass": [
-          90.58333333333333,
-          104.78333333333333,
-          92.29166666666667,
-          91.475,
-          113.25
+          101.28333333333333,
+          93.33333333333333,
+          103.275,
+          121.24166666666666,
+          89.875
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
@@ -1226,25 +1226,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
     {
       "label": "stack c4_warrior_of_dawn source 0",
       "status": "measured",
-      "measured": 18.971666666666668,
+      "measured": 18.958333333333336,
       "expected": null,
-      "low": 18.813659806901885,
-      "high": 19.12967352643145,
-      "explanation": "5 of 5 passes: 19.0083, 19.05, 18.9167, 19.0167, 18.8667; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.889699539285356,
+      "high": 19.026967127381315,
+      "explanation": "5 of 5 passes: 18.95, 18.9833, 18.9167, 19, 18.9417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c4-warrior-of-dawn-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1259,21 +1259,21 @@
           520608
         ],
         "per_pass": [
-          19.008333333333333,
-          19.05,
+          18.95,
+          18.983333333333334,
           18.916666666666668,
-          19.016666666666666,
-          18.866666666666667
+          19.0,
+          18.941666666666666
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
@@ -1296,25 +1296,25 @@
         "passes": 5,
         "source": 807268
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "4c9ab4a74481",
-        "5fb1a67362cc",
-        "715172b63459",
-        "f6186f59f920",
-        "f769f3263e91"
+        "1b8b44709805",
+        "2b173104c5b6",
+        "32550af3010d",
+        "af4637f2fd3d",
+        "d580c7c358d0"
       ],
       "selected": true
     },
     {
       "label": "stack c5_retribution dps",
       "status": "measured",
-      "measured": 492.9483333333334,
+      "measured": 527.6816666666666,
       "expected": null,
-      "low": 385.222800221194,
-      "high": 600.6738664454728,
-      "explanation": "5 of 5 passes: 462.525, 519.783, 447.933, 572.458, 462.042; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 460 x SPELL_FAILED_NOT_READY (67)",
+      "low": 443.5536191583961,
+      "high": 611.8097141749372,
+      "explanation": "5 of 5 passes: 593.383, 494.117, 496.942, 538.992, 514.975; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 458 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c5-retribution-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1327,32 +1327,32 @@
           707391
         ],
         "per_pass": [
-          462.525,
-          519.7833333333333,
-          447.93333333333334,
-          572.4583333333334,
-          462.0416666666667
+          593.3833333333333,
+          494.1166666666667,
+          496.94166666666666,
+          538.9916666666667,
+          514.975
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
     {
       "label": "stack c5_retribution source 807268",
       "status": "measured",
-      "measured": 351.84166666666664,
+      "measured": 378.81666666666666,
       "expected": null,
-      "low": 238.5463865931146,
-      "high": 465.1369467402187,
-      "explanation": "5 of 5 passes: 325.008, 385.108, 308.075, 432.442, 308.575; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 31, 35, 32, 34, 34; failed casts 807268: 460 x SPELL_FAILED_NOT_READY (67)",
+      "low": 295.14993925965314,
+      "high": 462.4833940736802,
+      "explanation": "5 of 5 passes: 441.642, 331.175, 362.175, 386.958, 372.133; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 39, 35, 34, 34, 36; failed casts 807268: 458 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c5-retribution-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -1366,21 +1366,21 @@
           707391
         ],
         "per_pass": [
-          325.0083333333333,
-          385.10833333333335,
-          308.075,
-          432.44166666666666,
-          308.575
+          441.64166666666665,
+          331.175,
+          362.175,
+          386.9583333333333,
+          372.1333333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
@@ -1412,25 +1412,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
     {
       "label": "stack c5_retribution source 801832",
       "status": "measured",
-      "measured": 95.33833333333334,
+      "measured": 97.58166666666666,
       "expected": null,
-      "low": 81.4336703877085,
-      "high": 109.24299627895817,
-      "explanation": "5 of 5 passes: 88.7417, 87.7167, 99, 103.033, 98.2; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 39, 41, 45, 47, 45",
+      "low": 86.30657218651776,
+      "high": 108.85676114681557,
+      "explanation": "5 of 5 passes: 97.8417, 92.9417, 91.2833, 103.833, 102.008; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 46, 41, 42, 48, 48",
       "scenario": "conformance-templar-stack-c5-retribution-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -1444,32 +1444,32 @@
           707391
         ],
         "per_pass": [
-          88.74166666666666,
-          87.71666666666667,
-          99.0,
-          103.03333333333333,
-          98.2
+          97.84166666666667,
+          92.94166666666666,
+          91.28333333333333,
+          103.83333333333333,
+          102.00833333333334
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
     {
       "label": "stack c5_retribution source 525028",
       "status": "measured",
-      "measured": 26.776666666666664,
+      "measured": 32.28666666666667,
       "expected": null,
-      "low": 12.101912228736653,
-      "high": 41.451421104596676,
-      "explanation": "5 of 5 passes: 29.7667, 28.1083, 21.825, 17.9333, 36.25; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 30, 32, 28, 22, 38",
+      "low": 8.456427388756673,
+      "high": 56.116905944576665,
+      "explanation": "5 of 5 passes: 34.9, 50.9833, 24.5583, 29.2, 21.7917; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 22, 38, 38, 32, 26",
       "scenario": "conformance-templar-stack-c5-retribution-pass-1",
       "spell_id": 525028,
       "rank_id": 525028,
@@ -1483,32 +1483,32 @@
           707391
         ],
         "per_pass": [
-          29.766666666666666,
-          28.108333333333334,
-          21.825,
-          17.933333333333334,
-          36.25
+          34.9,
+          50.983333333333334,
+          24.558333333333334,
+          29.2,
+          21.791666666666668
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
     {
       "label": "stack c5_retribution source 0",
       "status": "measured",
-      "measured": 18.991666666666667,
+      "measured": 18.996666666666666,
       "expected": null,
-      "low": 18.825309336194444,
-      "high": 19.15802399713889,
-      "explanation": "5 of 5 passes: 19.0083, 18.85, 19.0333, 19.05, 19.0167; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.907014799420367,
+      "high": 19.086318533912966,
+      "explanation": "5 of 5 passes: 19, 19.0167, 18.925, 19, 19.0417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c5-retribution-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1522,32 +1522,32 @@
           707391
         ],
         "per_pass": [
-          19.008333333333333,
-          18.85,
-          19.033333333333335,
-          19.05,
-          19.016666666666666
+          19.0,
+          19.016666666666666,
+          18.925,
+          19.0,
+          19.041666666666668
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1e5d7d3618a3",
-        "24e918108009",
-        "a467fd0bd349",
-        "b72b28111833",
-        "cd16f2987f57"
+        "2db3601a6063",
+        "a64fe2068f56",
+        "c07bdddd5d65",
+        "cf7364184f2b",
+        "f9db4e787b65"
       ],
       "selected": true
     },
     {
       "label": "stack c6_legacy_purefocus dps",
       "status": "measured",
-      "measured": 600.5783333333334,
+      "measured": 570.4033333333333,
       "expected": null,
-      "low": 415.3798075854327,
-      "high": 785.7768590812341,
-      "explanation": "5 of 5 passes: 685.842, 477.95, 612.958, 682.308, 543.833; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 449 x SPELL_FAILED_NOT_READY (67), 1 x SPELL_FAILED_NO_POWER (85)",
+      "low": 337.9409329673343,
+      "high": 802.8657336993324,
+      "explanation": "5 of 5 passes: 725.917, 446.308, 510.167, 524.158, 645.467; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 457 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c6-legacy-purefocus-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1562,32 +1562,32 @@
           707852
         ],
         "per_pass": [
-          685.8416666666667,
-          477.95,
-          612.9583333333334,
-          682.3083333333333,
-          543.8333333333334
+          725.9166666666666,
+          446.30833333333334,
+          510.1666666666667,
+          524.1583333333333,
+          645.4666666666667
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
     {
       "label": "stack c6_legacy_purefocus source 807268",
       "status": "measured",
-      "measured": 365.06,
+      "measured": 344.5883333333333,
       "expected": null,
-      "low": 198.22101045457245,
-      "high": 531.8989895454275,
-      "explanation": "5 of 5 passes: 450.558, 273.942, 369.6, 438.5, 292.7; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 40, 31, 35, 37, 30; failed casts 807268: 449 x SPELL_FAILED_NOT_READY (67), 1 x SPELL_FAILED_NO_POWER (85)",
+      "low": 169.31879697344,
+      "high": 519.8578696932266,
+      "explanation": "5 of 5 passes: 469.858, 246.95, 299.217, 325.692, 381.225; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 38, 29, 32, 33, 33; failed casts 807268: 457 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c6-legacy-purefocus-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -1603,21 +1603,21 @@
           707852
         ],
         "per_pass": [
-          450.55833333333334,
-          273.94166666666666,
-          369.6,
-          438.5,
-          292.7
+          469.85833333333335,
+          246.95,
+          299.21666666666664,
+          325.69166666666666,
+          381.225
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
@@ -1651,25 +1651,25 @@
           0.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
     {
       "label": "stack c6_legacy_purefocus source 801832",
       "status": "measured",
-      "measured": 169.45666666666665,
+      "measured": 164.93166666666667,
       "expected": null,
-      "low": 136.6171434825138,
-      "high": 202.2961898508195,
-      "explanation": "5 of 5 passes: 170.642, 147.575, 187.292, 181.258, 160.517; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 50, 44, 55, 53, 49",
+      "low": 130.4456813326392,
+      "high": 199.41765200069415,
+      "explanation": "5 of 5 passes: 178.683, 153, 156.533, 149.533, 186.908; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 53, 45, 47, 45, 56",
       "scenario": "conformance-templar-stack-c6-legacy-purefocus-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -1685,32 +1685,32 @@
           707852
         ],
         "per_pass": [
-          170.64166666666668,
-          147.575,
-          187.29166666666666,
-          181.25833333333333,
-          160.51666666666668
+          178.68333333333334,
+          153.0,
+          156.53333333333333,
+          149.53333333333333,
+          186.90833333333333
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
     {
       "label": "stack c6_legacy_purefocus source 525028",
       "status": "measured",
-      "measured": 47.038333333333334,
+      "measured": 41.89666666666667,
       "expected": null,
-      "low": 17.750669598113667,
-      "high": 76.325997068553,
-      "explanation": "5 of 5 passes: 45.5417, 37.5083, 36.9667, 43.5833, 71.5917; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 42, 38, 26, 36, 56",
+      "low": 10.373195600466058,
+      "high": 73.42013773286727,
+      "explanation": "5 of 5 passes: 58.4, 27.3917, 35.35, 30, 58.3417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 40, 34, 32, 32, 36",
       "scenario": "conformance-templar-stack-c6-legacy-purefocus-pass-1",
       "spell_id": 525028,
       "rank_id": 525028,
@@ -1726,32 +1726,32 @@
           707852
         ],
         "per_pass": [
-          45.541666666666664,
-          37.50833333333333,
-          36.96666666666667,
-          43.583333333333336,
-          71.59166666666667
+          58.4,
+          27.391666666666666,
+          35.35,
+          30.0,
+          58.34166666666667
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
     {
       "label": "stack c6_legacy_purefocus source 0",
       "status": "measured",
-      "measured": 19.023333333333333,
+      "measured": 18.986666666666668,
       "expected": null,
-      "low": 18.86173390289328,
-      "high": 19.184932763773386,
-      "explanation": "5 of 5 passes: 19.1, 18.925, 19.1, 18.9667, 19.025; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.884721798510107,
+      "high": 19.08861153482323,
+      "explanation": "5 of 5 passes: 18.975, 18.9667, 19.0667, 18.9333, 18.9917; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c6-legacy-purefocus-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1767,21 +1767,21 @@
           707852
         ],
         "per_pass": [
-          19.1,
-          18.925,
-          19.1,
+          18.975,
           18.966666666666665,
-          19.025
+          19.066666666666666,
+          18.933333333333334,
+          18.991666666666667
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
@@ -1810,25 +1810,25 @@
         "passes": 5,
         "source": 801832
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "1f7d02848585",
-        "458235c25da0",
-        "865e56aa26a2",
-        "8cb898673f3d",
-        "dd7b24e40a49"
+        "083c8a4bc4cc",
+        "56337612869c",
+        "65db3d368a38",
+        "d663b2128f53",
+        "fc5b1ef4ce8f"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet dps",
       "status": "measured",
-      "measured": 632.6800000000001,
+      "measured": 644.0600000000001,
       "expected": null,
-      "low": 447.07982031764334,
-      "high": 818.2801796823568,
-      "explanation": "5 of 5 passes: 534.525, 650.125, 733.758, 700.4, 544.592; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 409 x SPELL_FAILED_NOT_READY (67)",
+      "low": 527.4303705470372,
+      "high": 760.6896294529629,
+      "explanation": "5 of 5 passes: 668.85, 719.183, 635.95, 564.275, 632.042; 99% Student t interval of the mean of the passes; measured: health the target lost from the start of the rotation to the end of the drain, per second of rotation; failed casts 807268: 420 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -1843,32 +1843,32 @@
           806525
         ],
         "per_pass": [
-          534.525,
-          650.125,
-          733.7583333333333,
-          700.4,
-          544.5916666666667
+          668.85,
+          719.1833333333333,
+          635.95,
+          564.275,
+          632.0416666666666
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet source 807268",
       "status": "measured",
-      "measured": 375.475,
+      "measured": 375.63,
       "expected": null,
-      "low": 232.76118445934455,
-      "high": 518.1888155406555,
-      "explanation": "5 of 5 passes: 304.567, 377.292, 447.642, 440.917, 306.958; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 32, 35, 38, 37, 31; failed casts 807268: 409 x SPELL_FAILED_NOT_READY (67)",
+      "low": 291.40845277859665,
+      "high": 459.85154722140334,
+      "explanation": "5 of 5 passes: 401.717, 433.417, 354.875, 332.892, 355.25; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 35, 38, 33, 34, 34; failed casts 807268: 420 x SPELL_FAILED_NOT_READY (67)",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 807268,
       "rank_id": 807268,
@@ -1884,32 +1884,32 @@
           806525
         ],
         "per_pass": [
-          304.56666666666666,
-          377.2916666666667,
-          447.64166666666665,
-          440.9166666666667,
-          306.9583333333333
+          401.71666666666664,
+          433.4166666666667,
+          354.875,
+          332.89166666666665,
+          355.25
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet source 807035",
       "status": "measured",
-      "measured": 16.361666666666668,
+      "measured": 14.065000000000001,
       "expected": null,
-      "low": 7.409012048953159,
-      "high": 25.314321284380178,
-      "explanation": "5 of 5 passes: 9.425, 20.5333, 18.3167, 18.4917, 15.0417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 5, 11, 10, 10, 8",
+      "low": 6.988617849475231,
+      "high": 21.14138215052477,
+      "explanation": "5 of 5 passes: 16.625, 18.6583, 11.1417, 12.975, 10.925; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 9, 10, 6, 7, 6",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 807035,
       "rank_id": 807035,
@@ -1925,32 +1925,32 @@
           806525
         ],
         "per_pass": [
-          9.425,
-          20.533333333333335,
-          18.316666666666666,
-          18.491666666666667,
-          15.041666666666666
+          16.625,
+          18.658333333333335,
+          11.141666666666667,
+          12.975,
+          10.925
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet source 801832",
       "status": "measured",
-      "measured": 183.59333333333333,
+      "measured": 189.45499999999998,
       "expected": null,
-      "low": 136.19653731195828,
-      "high": 230.9901293547084,
-      "explanation": "5 of 5 passes: 155.117, 202, 211.583, 178.225, 171.042; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 47, 60, 63, 53, 52",
+      "low": 164.95709581693032,
+      "high": 213.95290418306965,
+      "explanation": "5 of 5 passes: 186.342, 207.075, 179.95, 178.492, 195.417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 55, 62, 54, 53, 58",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 801832,
       "rank_id": 801832,
@@ -1966,32 +1966,32 @@
           806525
         ],
         "per_pass": [
-          155.11666666666667,
-          202.0,
-          211.58333333333334,
-          178.225,
-          171.04166666666666
+          186.34166666666667,
+          207.075,
+          179.95,
+          178.49166666666667,
+          195.41666666666666
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet source 525028",
       "status": "measured",
-      "measured": 38.09166666666666,
+      "measured": 45.81666666666667,
       "expected": null,
-      "low": 24.27717077201835,
-      "high": 51.90616256131497,
-      "explanation": "5 of 5 passes: 46.1667, 31.1917, 36.9917, 43.8, 32.3083; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 30, 44, 38, 48, 28",
+      "low": 8.526638393638429,
+      "high": 83.1066949396949,
+      "explanation": "5 of 5 passes: 44.9667, 40.9083, 70.9333, 20.825, 51.45; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 32, 34, 42, 32, 42",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 525028,
       "rank_id": 525028,
@@ -2007,32 +2007,32 @@
           806525
         ],
         "per_pass": [
-          46.166666666666664,
-          31.191666666666666,
-          36.99166666666667,
-          43.8,
-          32.30833333333333
+          44.96666666666667,
+          40.90833333333333,
+          70.93333333333334,
+          20.825,
+          51.45
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
     {
       "label": "stack c7_scarlet source 0",
       "status": "measured",
-      "measured": 19.158333333333335,
+      "measured": 19.093333333333334,
       "expected": null,
-      "low": 18.90820811367428,
-      "high": 19.40845855299239,
-      "explanation": "5 of 5 passes: 19.25, 19.1083, 19.225, 18.9667, 19.2417; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
+      "low": 18.937295191244562,
+      "high": 19.249371475422105,
+      "explanation": "5 of 5 passes: 19.2, 19.125, 19.05, 19.0917, 19; 99% Student t interval of the mean of the passes; measured: damage of the source on the target (every direct and periodic hit), per second of rotation; hits per pass: 49, 49, 49, 49, 49",
       "scenario": "conformance-templar-stack-c7-scarlet-pass-1",
       "spell_id": 0,
       "rank_id": 0,
@@ -2048,21 +2048,21 @@
           806525
         ],
         "per_pass": [
-          19.25,
-          19.108333333333334,
-          19.225,
-          18.966666666666665,
-          19.241666666666667
+          19.2,
+          19.125,
+          19.05,
+          19.091666666666665,
+          19.0
         ]
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     },
@@ -2085,14 +2085,14 @@
         "passes": 5,
         "source": 807035
       },
-      "server_commit": "12b87936af97",
-      "build": "5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03",
+      "server_commit": "e2142ac04562",
+      "build": "1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f",
       "runs": [
-        "2b475a9a2286",
-        "47d710da082f",
-        "a96afc1fdd45",
-        "b38f3ab9d4d5",
-        "c45c3c954a09"
+        "1b6a51ac8488",
+        "5cd6221d3b17",
+        "70b0d21fc081",
+        "827acac27bbf",
+        "d2f7f07dddd2"
       ],
       "selected": true
     }

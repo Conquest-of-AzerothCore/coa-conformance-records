@@ -1,22 +1,22 @@
 # Class conformance: Chronomancer (class 22)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-0d22a196-9e03a823e8d7ac30/.cache/conformance/chronomancer-final/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-0d22a196-9e03a823e8d7ac30/.cache/verify-all/20261209-145903`
-- Build judged: commit 11695d65a4d3, worldserver sha256 cda7dabc1b23a1316e9442b807446ff0a4b52b7ba812d9aa2824634a3e2bf3c1
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/chronomancer-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 1857 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2278 |
+| ok | 2275 |
 | tolerated | 0 |
-| alert | 13 |
+| alert | 14 |
 | unreadable | 41 |
 | unmodelled | 297 |
 | ambiguous_tooltip | 21 |
 | insufficient_trials | 0 |
-| unmeasured | 6 |
+| unmeasured | 8 |
 | measured | 82 |
 | closed | 4 |
 | not_measured | 39 |
@@ -186,7 +186,7 @@ Measured and reported, never used to explain a deviation.
 | 706779 | Time Wizard: Correct the Mistake crit +8% | 11 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 |
 | 706969 | Chronostasis: the slow lasts 8 sec | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 706973 | Backtrack: the dummy is not yanked before 3.5 s into the aura | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 707430 | Timerend transforms Wand of Time (572578 at level 60) | 2 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 707430 | Timerend transforms Wand of Time (572578 at level 60) | 1 | 0 | 0 | 0 | 3 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 707551 | Wand Master (10%): Artificer's Wand attacks +10% | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707553 | Distorted Time: Decomposition lasts 3 s longer (gone at 24200 ms) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707555 | Slipstream makes the enemy immune to damage: a Discordance cast during it deals no hit, one without it deals one | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -226,7 +226,7 @@ Measured and reported, never used to explain a deviation.
 | 804452 | Conduction Burst: Shatter Echo +20% while Aether Compression is active | 6 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 10 | 0 | 0 |
 | 804461 | Babify: damage dealt breaks the babify | 14 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804462 | Time Out! with 804462: the reduction is cut by 75% (damage taken x0.775) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804478 | Artificer's Wand transforms Unmake (561357 at level 60) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 804478 | Artificer's Wand transforms Unmake (561357 at level 60) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 804488 | Sands of Time: the stack is gone 10.6 s after it was applied | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804490 | Roll Back: the increase is gone 5.6 s after the first use | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804491 | Fortify Timeline | 11 | 0 | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 5 |
@@ -257,7 +257,7 @@ Measured and reported, never used to explain a deviation.
 | 806300 | Rippling Power rank 1: Spirit +8% | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 806301 | Eternity Warper (Aeon of Resilience: an ally at 46 yd, beyond 40 yd, does not carry the delay) | 12 | 0 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
 | 806302 | Shimmer: one stack raises healing done by 4% | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 806312 | Infinite Keeper vortex does not strike an enemy beyond 8 yd: 0 events | 13 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 806312 | Infinite Keeper vortex does not strike an enemy beyond 8 yd: 0 events | 12 | 0 | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 806315 | Temporal Anomaly lasts 10 s | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 806335 | Melt Reality | 29 | 0 | 0 | 8 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 806337 | Hourglass haste lasts 5 s (held 4700, gone 5300) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |

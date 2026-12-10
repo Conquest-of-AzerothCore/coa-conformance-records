@@ -1,24 +1,24 @@
 # Class conformance: Barbarian (class 12)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-1aacef4a-0bbc2cac078f6039/.cache/conformance/barbarian-pair/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-1aacef4a-0bbc2cac078f6039/.cache/verify-all/20261208-021309`
-- Build judged: commit b332246f4682, worldserver sha256 21b6612b5773b3ca184544d0cc112086d445e6509b4ab3dd5e4919adeabb25d8
-- Scenarios: 2846 with a result, 0 without a result, 1 not passed, 0 refused as another build
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/barbarian-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
+- Scenarios: 2937 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2170 |
+| ok | 2181 |
 | tolerated | 0 |
-| alert | 27 |
+| alert | 24 |
 | unreadable | 12 |
-| unmodelled | 266 |
+| unmodelled | 264 |
 | ambiguous_tooltip | 15 |
-| insufficient_trials | 3 |
-| unmeasured | 12 |
-| measured | 50 |
-| closed | 12 |
+| insufficient_trials | 2 |
+| unmeasured | 13 |
+| measured | 49 |
+| closed | 14 |
 | not_measured | 10 |
 
 ## Known modifiers
@@ -27,7 +27,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 
 | aura | effect | aura type | EffectBasePoints | EffectRealPointsPerLevel | value at level 60 | measured present |
 |---|---|---|---|---|---|---|
-| 887000 | 0 | 341 | -1 | 0.1 | +6% | 2846 of 2846 runs |
+| 887000 | 0 | 341 | -1 | 0.1 | +6% | 2937 of 2937 runs |
 
 ## Verdicts by spell
 
@@ -114,14 +114,14 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 572614 | Throw Weapon (125% of the ranged roll at +20000 ranged attack power) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572799 | Drunken Frenzy (Unbridled Rage: Honored Ancestor Physical damage +15%) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 573064 | 573064 ale_ap | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 573228 | Decapitate (each additional Energy spent +1% damage against monsters) | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 573228 | Decapitate (each additional Energy spent +1% damage against monsters) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573256 | Frozen Blades (does not stack with Chilling Presence 300958) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 574321 | Spear Thrower (Throw Weapon resets the Spears' cooldown at 30%) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 680302 | Enduring Shout | 16 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681060 | Liquid Courage (5 Fill Level stacks: damage taken x 0.90) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 681063 | Reckful (Smash 30% chance to not trigger a cooldown) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 681441 | Enduring Shout (Stamina +54 to the caster) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 681466 | 681466 reset_rate | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 681466 | 681466 reset_rate | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 681473 | Breaking Morale (Ancestral Strike +25%) | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704240 | 704240 ten_stack_damage | 12 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 704876 | Rancor (a Brutal Swing hit triggers 2 extra main-hand auto attacks) | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -156,7 +156,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 705232 | 705232 guts_spilled | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705234 | Frothing Savage (no gain on a dummy that is not bleeding) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705235 | tick_rate | 4 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 705238 | 705238 entrails_cap | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 705238 | 705238 entrails_cap | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 705240 | Deep Fury (one Smash hit sends one cooldown modification of Unbridled Rage) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705242 | 705242 bib_held | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 706352 | 706352 horror resist (+25% to resist a horror) | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -165,7 +165,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 706404 | 706404 no_stack_ally | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 706481 | Body Builder (size +7% while Strength is below Agility) | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 706558 | Hunting for Sport (damage vs 2528 armor while Unbridled Rage is active: x1.0672) | 4 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 706653 | 706653 hunt_slow | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 706653 | 706653 spirit_taken | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 706804 | Legacy of the Amani (extra spear strikes for 40% of the damage dealt) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 706821 | Drinking Frenzy (one proc grants exactly one Fill Level stack: 0 -> 1) | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 707207 | Forward Advance (Whirling Advance travels 12 -> 15 yd) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -188,8 +188,8 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 707779 | 707779 no_bleed_crit | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 712429 | Rally Behind Me! (the window after the free Warband lasts 90 s) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 712467 | Spirit of War (the enemy mage's spell pushback +20%) | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 712468 | Spirit of Bloodshed (Physical damage taken unchanged above 35% health) | 9 | 0 | 0 | 0 | 4 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 712673 | To The Bone (Magic damage taken +2%, Q-bb-9 answer A, F-bb-14) | 6 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 712468 | Spirit of Bloodshed (Physical damage taken unchanged above 35% health) | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 712673 | To The Bone (Magic damage taken +2%, Q-bb-9 answer A, F-bb-14) | 7 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | 800131 | kill_stack_cap | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800132 | Thane's Guard fixture (worn shield 17190 armor of subclass 6: 0 -> 1212) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 |
 | 800152 | Hodir's Wrath (Frost attack power term 1.2) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -264,7 +264,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 807861 | 807861 kill_extends | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807863 | Giant Tosser (no extra Energy within 20 yd) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807864 | 807864 hunt_beyond | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 807875 | Crusher (auto attacks 20% chance to reset Crush) | 0 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 807875 | Crusher (auto attacks 20% chance to reset Crush) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 807948 | Grisly Meal (refused in combat) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 850021 | Killing Spree | 24 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 4 | 0 | 0 |
 | 850043 | Killing Spree (Ready to Kill holds 5.7 s, ended 6.3 s after Born in Blood) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -280,7 +280,7 @@ Verdicts of the passive effects by measurement family.
 | P2 | 17 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 18 | 1 | 0 |
 | P3 | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P4 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| P5 | 0 | 0 | 0 | 0 | 48 | 0 | 0 | 0 | 0 | 11 | 0 |
+| P5 | 0 | 0 | 0 | 0 | 46 | 0 | 0 | 0 | 0 | 13 | 0 |
 | P6 | 0 | 0 | 0 | 0 | 27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P7 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -297,7 +297,3 @@ Verdicts of the passive effects by measurement family.
 - `501063 effect_value e0 #0`
 - `501064 effect_value e0 #0`
 - `501065 effect_value e0 #0`
-
-## Runs that did not pass
-
-- `conformance-barbarian-behaviour-573228-metric-delta-energy-half`: failed: set_health_pct cannot raise health

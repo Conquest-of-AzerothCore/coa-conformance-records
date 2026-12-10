@@ -1,22 +1,22 @@
 # Class conformance: Cultist (class 25)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/cultist-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/cultist-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 1923 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2456 |
-| tolerated | 1 |
-| alert | 72 |
+| ok | 2455 |
+| tolerated | 0 |
+| alert | 74 |
 | unreadable | 83 |
 | unmodelled | 349 |
-| ambiguous_tooltip | 13 |
+| ambiguous_tooltip | 12 |
 | insufficient_trials | 0 |
-| unmeasured | 0 |
+| unmeasured | 1 |
 | measured | 163 |
 | closed | 9 |
 | not_measured | 55 |
@@ -38,7 +38,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 92130 | Corrupting Whispers (damage dealt procs 706725 at 15%) | 8 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 92131 | Herald of the Depths (teaches active spell 520326) | 13 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 255275 | Hour of Twilight (early channel cancel does not apply Corrupt Mind) | 16 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 300264 | Prophetic Compulsion (no bonus without Black Blood on ally) | 7 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 300264 | Prophetic Compulsion (no bonus without Black Blood on ally) | 8 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
 | 300265 | Devourer (Devour Magic affects 2 nearby allies) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | 300268 | Adaptive Combatant 300268 (dodge chance) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300270 | Mind Leak (no reduction at 60 Insanity threshold) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -47,7 +47,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 300278 | Bulwark of Horror (charge restore on avoided swing) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 300280 | Encroaching Presence (Rift still on CD at 41800 ms after melee crit) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300284 | Dark Reservoir (Eldritch Shock 0 SP contrast, unchanged) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 300286 | Void-Touched (Gaze of CThun heal scales at 5 stacks, 0 SP) | 9 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 300286 | Void-Touched (Gaze of CThun heal scales at 5 stacks, 0 SP) | 8 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 300287 | Forbidden Resilience (+25% offensive dispel resist while Herald of the Depths is active) | 4 | 0 | 14 | 0 | 2 | 0 | 0 | 0 | 4 | 0 | 2 |
 | 300290 | Dark Rites (Herald gate: slowed to 50% without Herald, floored at 100% with Herald) | 2 | 0 | 6 | 0 | 3 | 0 | 0 | 0 | 2 | 0 | 1 |
 | 300291 | Void Barrier (control: Herald does not grant 301259 without 300291) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
@@ -146,7 +146,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 570249 | Dark Infusion (secondary infusions heal and expand to three allies each) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572064 | Split Mind (killing a non-XP critter keeps Wracked Mind) | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572103 | Tentacle of N'Zoth (killing the tentacle ends Thoughtseize silence early) | 18 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 572141 | Twilight Shieldtoss (+50% damage at 50 Insanity stacks) | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 572141 | Twilight Shieldtoss (+50% damage at 50 Insanity stacks) | 8 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572637 | Whispers of Yogg-Saron (-5% healing taken on targeted ally) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
 | 572791 | Whispers of C'thun | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 3 |
 | 572846 | Entropic Slam (8x +20000 AP casts: 130% normalized weapon damage plus 98 Shadow damage) | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -242,7 +242,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 800368 | Isolate (aura lasts $d = 10000 ms) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800402 | Devour Curse (self heal at +20000 SP) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800413 | Wrath of the Black Empire | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
-| 800416 | Horrorbolt | 21 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
+| 800416 | Horrorbolt | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
 | 800430 | Entropic Singularity (monotonic gradient step 2: 5 yd vs 2 yd from center, D-38) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 800432 | Psychic Suppression (803746 debuff present while channeling and removed on end) | 15 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 800446 | Darkwither | 45 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -278,7 +278,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 804670 | Abyssal Ward (usable while stunned) | 12 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 2 |
 | 804777 | Eldritch Ritual (10 channelers destroy Ritual Stone 50298 and summon Faceless Destroyer 50263) | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805110 | Black Prayer (520418 reduces enemy attack speed by 20%) | 10 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 805114 | Mass Nightmare (non-player interrupt 3 sec) | 6 | 0 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 805114 | Mass Nightmare (non-player interrupt 3 sec) | 5 | 0 | 1 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 805115 | End Times (lasts 15000 ms) | 14 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805116 | Hammer of Twilight | 25 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805117 | Nutcase (Shadow of the Void +10% critical damage) | 2 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
@@ -314,7 +314,7 @@ Verdicts of the passive effects by measurement family.
 
 | family | ok | tolerated | alert | unreadable | unmodelled | ambiguous_tooltip | insufficient_trials | unmeasured | measured | closed | not_measured |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| P1 | 109 | 0 | 67 | 0 | 54 | 12 | 0 | 0 | 142 | 0 | 0 |
+| P1 | 110 | 0 | 67 | 0 | 54 | 11 | 0 | 0 | 142 | 0 | 0 |
 | P2 | 40 | 0 | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 2 | 0 |
 | P3 | 5 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P4 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -100,12 +100,12 @@ Readings:
 - Shadow Brand 680517: expects 1050 (change +50), test server 1050: matches the test server
 - Flourish 805365: expects 1050 (change +50), test server 1050: matches the test server
 - Flourish 807637: expects 1050 (change +50), test server 1050: matches the test server
-- Noctis Blade 680615: expects 311 (change +50), test server 254: does not match the test server
+- Noctis Blade 680615: expects 323 (change +50), test server 256: does not match the test server
 - Shadow Brand 680517: expects 50 (change +50), test server 50: matches the test server
 - Flourish 805365: expects 52 (change +50), test server 52: matches the test server
 - Flourish 807637: expects 50 (change +50), test server 50: matches the test server
 
 To settle: Night King names Noctis Blade 680615, but its modifier changed spell_modifier of Shadow Brand 680517, Flourish 805365, Flourish 807637 by +50 and of Noctis Blade 680615 by +0 here. A reference log with Night King learned, showing whether Noctis Blade 680615 changes as the tooltip says, would settle it.
-To settle: Night King names Noctis Blade 680615, but its modifier changed spell_effect_value of Shadow Brand 680517, Flourish 805365, Flourish 807637 by +50 and of Noctis Blade 680615 by -7 here. A reference log with Night King learned, showing whether Noctis Blade 680615 changes as the tooltip says, would settle it.
+To settle: Night King names Noctis Blade 680615, but its modifier changed spell_effect_value of Shadow Brand 680517, Flourish 805365, Flourish 807637 by +50 and of Noctis Blade 680615 by -17 here. A reference log with Night King learned, showing whether Noctis Blade 680615 changes as the tooltip says, would settle it.
 
 Checks: `707067 e0 spell_modifier 680615`, `707067 e0 spell_effect_value 680615`

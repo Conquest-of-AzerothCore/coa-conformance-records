@@ -92,11 +92,11 @@ Tooltip numbers from the client data, the same at any level and stats:
 Readings:
 - Shock 504634: expects 1500 (change +500), test server 1000: does not match the test server
 - Shock Hidden Passive 707058: expects 1500 (change +500), test server 1500: matches the test server
-- Shock 504634: expects 735 (change +245), test server 493: does not match the test server
+- Shock 504634: expects 742.5 (change +247.5), test server 503: does not match the test server
 - Shock Hidden Passive 707058: expects 15 (change +5), test server 15: matches the test server
 
 To settle: Voltaic Bursts names Shock 504634, but its modifier changed spell_modifier of Shock Hidden Passive 707058 by +500 and of Shock 504634 by +0 here. A reference log with Voltaic Bursts learned, showing whether Shock 504634 changes as the tooltip says, would settle it.
-To settle: Voltaic Bursts names Shock 504634, but its modifier changed spell_effect_value of Shock Hidden Passive 707058 by +245 and of Shock 504634 by +3 here. A reference log with Voltaic Bursts learned, showing whether Shock 504634 changes as the tooltip says, would settle it.
+To settle: Voltaic Bursts names Shock 504634, but its modifier changed spell_effect_value of Shock Hidden Passive 707058 by +247.5 and of Shock 504634 by +8 here. A reference log with Voltaic Bursts learned, showing whether Shock 504634 changes as the tooltip says, would settle it.
 
 Checks: `705639 e0 spell_modifier 504634`, `705639 e0 spell_effect_value 504634`
 
@@ -176,12 +176,7 @@ Readings:
 - Invigoration 680918: expects 1002 (change +2), test server 1002: matches the test server
 - Invigoration 681273: expects 1002 (change +2), test server 1002: matches the test server
 - Raging Typhoon 500290: expects 1002 (change +2), test server 1002: matches the test server
-- Gale 570141: expects 462 (change +2), test server 446: does not match the test server
-- Invigoration 680918: expects 5 (change +2), test server 5: matches the test server
-- Invigoration 681273: expects 2 (change +2), test server 2: matches the test server
-- Raging Typhoon 500290: expects 4 (change +2), test server 4: matches the test server
 
 To settle: Aurat Scripts names Gale 570141, but its modifier changed spell_modifier of Invigoration 680918, Invigoration 681273, Raging Typhoon 500290 by +2 and of Gale 570141 by +0 here. A reference log with Aurat Scripts learned, showing whether Gale 570141 changes as the tooltip says, would settle it.
-To settle: Aurat Scripts names Gale 570141, but its modifier changed spell_effect_value of Invigoration 680918, Invigoration 681273, Raging Typhoon 500290 by +2 and of Gale 570141 by -14 here. A reference log with Aurat Scripts learned, showing whether Gale 570141 changes as the tooltip says, would settle it.
 
-Checks: `712431 e0 spell_modifier 570141`, `712431 e0 spell_effect_value 570141`
+Checks: `712431 e0 spell_modifier 570141`

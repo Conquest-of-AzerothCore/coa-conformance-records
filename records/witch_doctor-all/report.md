@@ -1,8 +1,8 @@
 # Class conformance: Witch Doctor (class 13)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/witch_doctor-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/witch_doctor-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2323 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
@@ -10,8 +10,8 @@
 | status | count |
 |---|---|
 | ok | 1827 |
-| tolerated | 12 |
-| alert | 71 |
+| tolerated | 13 |
+| alert | 70 |
 | unreadable | 266 |
 | unmodelled | 403 |
 | ambiguous_tooltip | 28 |
@@ -151,7 +151,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 705902 | Zalazane's Malice (Shrinking Jinx lasts 22 sec) | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705903 | Wizened (a real cast spends 3% less mana) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705904 | Wizened (Malefic Wrath spends 154 instead of 164 mana) | 5 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 705906 | For Da Loa! (Mass Allcure cleanses party members within 30 yd) | 9 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 705906 | For Da Loa! (Mass Allcure cleanses party members within 30 yd) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705907 | Loa Communion (Veil of Darkness pulses deal 100% more) | 4 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 705909 | One Armed Waltz (Big Bad Voodoo reduces the damage allies take by 25%) | 14 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 7 | 0 | 0 |
 | 705910 | Voodoo Strings (the strikes deal 30% of the Bad Juju damage over 3 sec) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -216,7 +216,7 @@ Applied to a hit model only when the run measures the aura on the character; val
 | 801678 | Stasis Ward (the burst stuns for 4 sec) | 9 | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801689 | Arcane Brew (spell power +58.5 at caster level 50, +73.5 at 60) | 8 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801690 | Master of Concoctions (only the next 3 offensive casts heal: 3 heals over 4 Hexfires) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 8 | 0 | 1 |
-| 801693 | Hex of Malice | 18 | 0 | 0 | 10 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 801693 | Hex of Malice | 17 | 1 | 0 | 10 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801696 | Spirit in a Bottle | 17 | 0 | 0 | 8 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801716 | Voice of Bwonsamdi (control: the same Hex without the Voice unleashes nothing) | 6 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801796 | Reclaim Soul | 8 | 0 | 0 | 16 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

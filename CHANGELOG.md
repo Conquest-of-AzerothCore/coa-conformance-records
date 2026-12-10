@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Unified refresh of all 22 generations across all 21 Conquest of Azeroth classes (IDs 12–32) copied byte-for-byte from the overnight full rerun `full-20261210` (`origin/main` `e2142ac04562`, build `1b84b4c478bb`, 2026-12-09 `Spell.dbc` `e264f6855ee3`, `61,063` scenarios passed / `0` failed, `60,974` verdicts). `tinker/all` now includes matching companion outputs (`report.md`, `alerts.tsv`, `questions.md`), and `witch_hunter/all` (post-`#15173`/`#15292`), `runemaster/all` (post-`#15180`), `barbarian/all`, `stormbringer/all`, `bloodmage/all`, and `chronomancer/all` are all refreshed on the same merged `main` build.
+- `README.md`: coverage table, provenance hashes, and caveats updated for `full-20261210`.
 - `README.md`: coverage table at 22 / 22 with `chronomancer/all`, its provenance hashes and its caveat.
 - `README.md`: coverage table at 21 / 21 with `bloodmage/all`, its provenance hashes, its DBC set and its caveat.
 - `README.md`: coverage table at 20 / 20, `pyromancer/all` provenance hashes and caveat.
@@ -24,11 +26,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `barbarian/all`: PR `#15261` is merged (`32d7c77673`, `2026-12-08`); README and CHANGELOG no longer call it open.
 - `README.md`: coverage table at 18 / 18, `barbarian/all` provenance hashes and its pair-run caveat.
 - `README.md`: coverage table at 17 / 17, `runemaster/all` provenance hashes, `--short` usage without `--class` filters, and a caveat that the Runemaster record predates the D-1 data-claim lots, fixes F-22 to F-26 and the round 13 review fixes.
-
-### Pending
-
-- Refresh `witch_hunter/all` (class 15) post-`#15173`.
-- Refresh `runemaster/all` with a long rerun of class 32 on a post-`#15180` build.
 
 ## [2026-12-07]
 

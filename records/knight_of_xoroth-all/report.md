@@ -1,21 +1,21 @@
 # Class conformance: Knight of Xoroth (class 17)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/generated/knight_of_xoroth-all/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-062d247d-c961ca4b40b80f9a/.cache/conformance/rerun/tinker-class-end-2/verify-all`
-- Build judged: commit 12b87936af97, worldserver sha256 5b9dbc0bf5b6c5ee6d93ca4bde2e5f353e0d72b9aa1f094e017f7b4096347a03
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/knight_of_xoroth-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2545 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 1754 |
+| ok | 1756 |
 | tolerated | 1 |
-| alert | 54 |
+| alert | 51 |
 | unreadable | 16 |
 | unmodelled | 236 |
 | ambiguous_tooltip | 36 |
-| insufficient_trials | 4 |
+| insufficient_trials | 5 |
 | unmeasured | 13 |
 | measured | 114 |
 | closed | 35 |
@@ -79,7 +79,7 @@ Measured and reported, never used to explain a deviation.
 | 501505 | Sever (generates 20 Rage) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 501518 | Infernal Strike (generates 2 Demonfire) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 503365 | Chainwhip (without an interrupt the second cast runs once the 20000 ms cooldown has ended, 2 casts) | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 504581 | Annihilation (+20% damage below 35% health, 30% against 50%) | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 504581 | Annihilation (+20% damage below 35% health, 30% against 50%) | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | 520005 | Brimstone Bludgeon (250% weapon damage at attack power 416) | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520008 | Blood Frenzy (Skulltaker at 3 Demonfire refunds nothing) | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 520290 | Murderous Might (Flames of Xoroth damage +25%) | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
@@ -196,7 +196,7 @@ Measured and reported, never used to explain a deviation.
 | 800999 | Demon's Blood (10 stacks raise a real heal by 10%: a Suffuse tick over its own aura amount, 1.00 to 1.10) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801002 | Unleash Pestilence | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801016 | Infernal Strike | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 801042 | Flay Corpse (exactly five heal ticks) | 6 | 0 | 4 | 0 | 1 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 801042 | Flay Corpse (exactly five heal ticks) | 11 | 0 | 0 | 0 | 1 | 0 | 0 | 4 | 0 | 0 | 0 |
 | 801053 | Pestilence of Conquest (casting speed of the dummy slowed by 10%) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 801054 | Pestilence of Death (critical hits deal 10% more) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 801059 | Flames of Xoroth | 15 | 0 | 0 | 8 | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -209,7 +209,7 @@ Measured and reported, never used to explain a deviation.
 | 802345 | Pestilence of War (with Harbinger of Pestilence 704182 each Demonfire spent heals 1.5%) | 6 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802581 | Warbringer (a heal the enemy player receives after the slam is 50% smaller) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802586 | Warbringer (damage per Demonfire consumed, 6 against 1) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 802602 | Doom (the ignite stacks 6 times) | 9 | 0 | 0 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 1 |
+| 802602 | Doom (the ignite stacks 6 times) | 8 | 0 | 1 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 1 |
 | 802610 | Ascended Warlock (a second Doom 42 s after Skulltaker is refused even with the cut) | 5 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 802615 | Fury of Xoroth (four Infernal Strikes leave 3 stacks of Xorothian Fury) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 802619 | Into the Maw (Hellmaw ends with a Hellfire Explosion) | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -239,7 +239,7 @@ Measured and reported, never used to explain a deviation.
 | 804786 | Pestilence of Apocalypse (the dummy takes 10% more Fire damage from you) | 8 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804787 | Path of Hellfire (Losing Momentum lasts 2 sec: present at 1.3 s, gone by 2.6 s) | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804788 | Hellfire Advance (control: accepted out of combat) | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804879 | Legion's Presence (Hellfire Imps deal 150% more Fire damage) | 15 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 804879 | Legion's Presence (Hellfire Imps deal 150% more Fire damage) | 14 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 804883 | Call: Hellfire Imp (the owner gains the threat of an imp that hit the dummy) | 10 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804947 | Screamin' Demon (Unleash Pestilence cooldown -15 sec) | 7 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 4 | 0 | 0 |
 | 805074 | Call: Hellfire Abyssal (the 40 yd damage reduction aura 302580 edge: the radius plus both combat reaches) | 17 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

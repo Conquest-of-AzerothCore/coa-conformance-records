@@ -1,22 +1,22 @@
 # Class conformance: Pyromancer (class 24)
 
-- Manifest: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-715406b8-d5d04b672435f5e2/.cache/conformance/pyromancer-final/manifest.json`
-- Results: `/home/fab/.t3/worktrees/azerothcore-wotlk-coa/t3-715406b8-d5d04b672435f5e2/.cache/verify-all/20261208-090625`
-- Build judged: commit 78f945bb978c, worldserver sha256 22f70e9b177f7ad2f67f5879cad1a0fba83584d933629685d6ef3e8ed1227315
+- Manifest: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/generated/pyromancer-all/manifest.json`
+- Results: `/home/fab/Projects/coa-wt-full-rerun-20261210/.cache/conformance/rerun/full-20261210/verify-all`
+- Build judged: commit e2142ac04562, worldserver sha256 1b84b4c478bbc6e92e4a8a374d8306fb2c0703544bd4c6156948feab7083404f
 - Scenarios: 2351 with a result, 0 without a result, 0 not passed, 0 refused as another build
 
 ## Verdicts by status
 
 | status | count |
 |---|---|
-| ok | 2460 |
+| ok | 2456 |
 | tolerated | 2 |
-| alert | 30 |
+| alert | 31 |
 | unreadable | 67 |
 | unmodelled | 311 |
 | ambiguous_tooltip | 41 |
 | insufficient_trials | 1 |
-| unmeasured | 7 |
+| unmeasured | 10 |
 | measured | 218 |
 | closed | 2 |
 | not_measured | 65 |
@@ -119,7 +119,7 @@ Measured and reported, never used to explain a deviation.
 | 572622 | Flames of Neltharion is refused at 0 Embers | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572626 | 572626 direct_unchanged | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 572890 | Firefall: an enemy 35 yd from the target: 1 hit(s) | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 572894 | 572894 amount_spirit: heal in [1903, 1957] | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 572894 | 572894 amount_spirit: heal in [1903, 1957] | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 573283 | Invoke buff off_at_11s | 8 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 582764 | Inferno Barrier on a Barbarian ally: caster Spirit 1430 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 680369 | Ignis Ultimatus ends on the same client cancel | 30 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -237,7 +237,7 @@ Measured and reported, never used to explain a deviation.
 | 804231 | Reborn from Ash | 10 | 0 | 0 | 5 | 1 | 0 | 0 | 5 | 0 | 0 | 0 |
 | 804300 | Flamecasting: 25% per Heat gain | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 1 |
 | 804301 | 804301 wreath_second_held | 39 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 804617 | 804617 three | 9 | 0 | 0 | 0 | 4 | 2 | 0 | 0 | 16 | 0 | 0 |
+| 804617 | 804617 three | 8 | 0 | 0 | 0 | 4 | 2 | 0 | 1 | 16 | 0 | 0 |
 | 804662 | Melt Lock opens a locked chest | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 804868 | Flame Seeker: tracks elementals | 3 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 805378 | Crescendo and 25% spell haste: three heals by 9.6 s | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
@@ -269,8 +269,8 @@ Measured and reported, never used to explain a deviation.
 | 807622 | Volcanic Shell | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807679 | Reborn from Ash | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807686 | Binding Flames: nothing on yourself | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 807882 | 807882 three | 9 | 0 | 0 | 0 | 4 | 2 | 0 | 0 | 16 | 0 | 0 |
-| 807912 | 807912 three | 9 | 0 | 0 | 0 | 4 | 2 | 0 | 0 | 16 | 0 | 0 |
+| 807882 | 807882 three | 8 | 0 | 0 | 0 | 4 | 2 | 0 | 1 | 16 | 0 | 0 |
+| 807912 | 807912 three | 8 | 0 | 0 | 0 | 4 | 2 | 0 | 1 | 16 | 0 | 0 |
 | 807935 | 807935 Spirit | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 807944 | The end heal reaches every near party member | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 808012 | 808012 restores 33 mana every 5 sec | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

@@ -248,7 +248,7 @@ Readings:
 - Energize Rage 582765: expects 1030 (change +30), test server 1030: matches the test server
 - Rage 504241: expects 1030 (change +30), test server 1000: does not match the test server
 - Rage 504895: expects 1030 (change +30), test server 1000: does not match the test server
-- Taldaram's Torment 802580: expects 204 (change +30), test server 174: does not match the test server
+- Taldaram's Torment 802580: expects 205 (change +30), test server 175: does not match the test server
 - Energize Rage 582765: expects 60 (change +30), test server 60: matches the test server
 - Rage 504241: expects 50 (change +30), test server 20: does not match the test server
 - Rage 504895: expects 70 (change +30), test server 40: does not match the test server
